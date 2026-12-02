@@ -1,6 +1,6 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画 / flyer=チラシ。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-02T21:30:00",
+ "updated": "2026-12-02T21:48:14",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
   {
@@ -208,9 +208,9 @@
     "#Wolly街ナビ",
     "#Wolly"
    ],
-   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/ce2df485.mp4",
-   "file": "media/videos/ce2df485.mp4",
-   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/ce2df485.jpg",
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_A_%E3%81%82%E3%82%8B%E6%9C%9D%E3%81%AE%E3%83%9E%E3%83%9E.mp4",
+   "file": "media/videos/富士見エリア_紹介動画_A_ある朝のママ.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_A_%E3%81%82%E3%82%8B%E6%9C%9D%E3%81%AE%E3%83%9E%E3%83%9E.jpg",
    "size": "1080x1920",
    "seconds": 25.5,
    "use": [
@@ -238,9 +238,9 @@
     "#Wolly街ナビ",
     "#Wolly"
    ],
-   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/3aa54de0.mp4",
-   "file": "media/videos/3aa54de0.mp4",
-   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/3aa54de0.jpg",
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_C_%E5%9C%B0%E5%9B%B3%E3%81%AE%E6%97%85.mp4",
+   "file": "media/videos/富士見エリア_紹介動画_C_地図の旅.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_C_%E5%9C%B0%E5%9B%B3%E3%81%AE%E6%97%85.jpg",
    "size": "1080x1920",
    "seconds": 25.5,
    "use": [
@@ -251,6 +251,151 @@
     "公式LINE のメッセージ（動画）"
    ],
    "memo": ""
+  },
+  {
+   "id": "video-dcca1490",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-02",
+   "title": "2026-12-02 イベント 1周目",
+   "caption": "さいたま市のママへ\n今週、親子で行けるイベントあるかな？\nWolly街ナビの「イベント」は、毎日あたらしい情報にかわるよ。\n気になったら「保存」や「予定に」でメモしておけるよ。おでかけスポットもいっしょに見られるよ。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq\nLINEで友だち追加👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_1%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/さいたま市_街ナビ説明_2026-12-02_イベント_1周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_1%E5%91%A8%E7%9B%AE.jpg",
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：場面の切りかえに効果音（ポン・シュッ） / チラシ：ほかのサイトの写真は使わず、アイコンと色で見せる / 共通：日にち・店名は街ナビにあるものだけ"
+  },
+  {
+   "id": "video-5bd30792",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-02",
+   "title": "2026-12-02 保育園幼稚園 1周目",
+   "caption": "さいたま市のママへ\n保育園のじゅんび、いつから始めるのかな？\nWolly街ナビの「保活ナビ」なら、やることが順番にならんでいるよ。\n「いつまでに？」がわかるカレンダー、保育の認定の説明、点数をはかる「ものさし」も。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq\nLINEで友だち追加👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_1%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/さいたま市_街ナビ説明_2026-12-02_保育園幼稚園_1周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_1%E5%91%A8%E7%9B%AE.jpg",
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：見つかるものは2〜3個だけ、1つ約3秒 / チラシ：STEP の番号と色で順番を見せる（保活ナビの並び） / チラシ：言葉は短く、見出し＋1行"
+  },
+  {
+   "id": "video-d6eff6b9",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-02",
+   "title": "2026-12-02 公園 1周目",
+   "caption": "さいたま市のママへ\n週末、どこの公園に行こうかな？\nWolly街ナビの「公園」では、駐車場がある27公園を地図で見られるよ。\nトイレやテントOKかなど、100項目のチェックもあるよ。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq\nLINEで友だち追加👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E5%85%AC%E5%9C%92_1%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/さいたま市_街ナビ説明_2026-12-02_公園_1周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E5%85%AC%E5%9C%92_1%E5%91%A8%E7%9B%AE.jpg",
+   "size": "1080x1920",
+   "seconds": 16.4,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：地図や画面は本物を見せる（作り物の絵にしない） / チラシ：数字を大きく（27公園・100項目） / 共通：案内は最後に1つだけ"
+  },
+  {
+   "id": "video-3e8d55c0",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-02",
+   "title": "2026-12-02 妊娠出産子育て 1周目",
+   "caption": "さいたま市のママへ\n赤ちゃんがきたら、まず何からすればいいかな？\nWolly街ナビの「妊娠・出産」をひらくと、やること・もらえるお金・手助けが、じゅんばんに見られるよ。\n「いつやる？」がわかる早見チャートや、届け出の流れもあるよ。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq\nLINEで友だち追加👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_1%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/さいたま市_街ナビ説明_2026-12-02_妊娠出産子育て_1周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_1%E5%91%A8%E7%9B%AE.jpg",
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：冒頭0秒めから困りごとの大きな文字を出す（サムネイルになる） / チラシ：「じっさいの画面」を見せて、番号つきで1つずつ説明する / チラシ：ピンクは妊娠・出産の色（ライフステージの色分け）"
+  },
+  {
+   "id": "video-210b0736",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-02",
+   "title": "2026-12-02 支援 1周目",
+   "caption": "さいたま市のママへ\nママ同士でおしゃべりできる場所、あるかな？\nWolly街ナビの「交流施設」では、市内69か所の子育て支援センターを、家から近い順に見られるよ。\nあいている曜日や時間も、すぐわかるよ。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq\nLINEで友だち追加👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E6%94%AF%E6%8F%B4_1%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/さいたま市_街ナビ説明_2026-12-02_支援_1周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E6%94%AF%E6%8F%B4_1%E5%91%A8%E7%9B%AE.jpg",
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：地図はゆっくり見せて「わたしの町」と思える画角に / チラシ：「家から近い順」のように、ふつうの検索とのちがいを1行で / チラシ：数字を大きく（69か所）"
   },
   {
    "id": "flyer-e7450ad4",
