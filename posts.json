@@ -1,0 +1,305 @@
+{
+ "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画 / flyer=チラシ。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
+ "updated": "2026-12-02T21:01:42",
+ "site": "https://wolly-spot.github.io/wolly-sns/",
+ "posts": [
+  {
+   "id": "fujimi-s-fujimino-usagihouse",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "お店情報",
+   "date": "2026-12-02 21:01",
+   "title": "上福岡の「ふじみ野うさぎハウス」",
+   "caption": "上福岡の「ふじみ野うさぎハウス」\n\nうさぎ専門の保護施設だよ。ふれあいから新しい家族さがしまで紹介されてるよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：号外NET 富士見市・ふじみ野市）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261202_fujimi_s-fujimino-usagihouse.jpg"
+   ],
+   "file": "media/posts/20261202_fujimi_s-fujimino-usagihouse.jpg",
+   "source": {
+    "name": "号外NET 富士見市・ふじみ野市",
+    "url": "https://fujimi-fujimino.goguynet.jp/2026/12/01/fujiminousagihouse/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-e-lalaport-1500pt",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-02 21:01",
+   "title": "お店と通販の両方で1,500ptもらえる（〜1/31）",
+   "caption": "お店と通販の両方で1,500ptもらえる（〜1/31）\n\nエントリーして、お店とオンラインでそれぞれ3,000円以上の買い物をするともらえるよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：ららぽーと富士見）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261202_fujimi_e-lalaport-1500pt.jpg"
+   ],
+   "file": "media/posts/20261202_fujimi_e-lalaport-1500pt.jpg",
+   "source": {
+    "name": "ららぽーと富士見",
+    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3688466.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-s-lorrainebrow-tonarie",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "お店情報",
+   "date": "2026-12-02 21:01",
+   "title": "トナリエふじみ野に眉とまつ毛のお店",
+   "caption": "トナリエふじみ野に眉とまつ毛のお店\n\n1階NICE NAILのとなりに「ロレインブロウ」の看板が出たよ。オープン日はまだだって。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：号外NET 富士見市・ふじみ野市）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261202_fujimi_s-lorrainebrow-tonarie.jpg"
+   ],
+   "file": "media/posts/20261202_fujimi_s-lorrainebrow-tonarie.jpg",
+   "source": {
+    "name": "号外NET 富士見市・ふじみ野市",
+    "url": "https://fujimi-fujimino.goguynet.jp/2026/12/02/lorrainebrow/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-hoiku-jan-2027",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-02 21:01",
+   "title": "保育園 1月から入る申込み 〆12/10",
+   "caption": "保育園 1月から入る申込み 〆12/10\n\nさいたま市の保育施設、1月利用の申込みは12/10まで。電子申請は17時までだよ。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：さいたま市）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261202_saitama_e-hoiku-jan-2027.jpg"
+   ],
+   "file": "media/posts/20261202_saitama_e-hoiku-jan-2027.jpg",
+   "source": {
+    "name": "さいたま市",
+    "url": "https://www.city.saitama.lg.jp/003/001/015/001/p100639.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-s-mcd-higashiurawa-ekimae",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "お店情報",
+   "date": "2026-12-02 21:01",
+   "title": "東浦和駅前にマクドナルドの新店 12月下旬",
+   "caption": "東浦和駅前にマクドナルドの新店 12月下旬\n\n東浦和駅前に新しいお店ができる予定。開店は12月下旬だよ。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：さいたマガジン）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261202_saitama_s-mcd-higashiurawa-ekimae.jpg"
+   ],
+   "file": "media/posts/20261202_saitama_s-mcd-higashiurawa-ekimae.jpg",
+   "source": {
+    "name": "さいたマガジン",
+    "url": "https://www.saitama-e.com/mcdonalds-higashi-urawa-ekimae/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-s-kura-urawa-corso",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "お店情報",
+   "date": "2026-12-02 21:01",
+   "title": "浦和コルソに「くら寿司」12/3オープン",
+   "caption": "浦和コルソに「くら寿司」12/3オープン\n\n浦和駅西口から歩いてすぐ。席が多くて家族でも入りやすそう。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：さいたマガジン）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261202_saitama_s-kura-urawa-corso.jpg"
+   ],
+   "file": "media/posts/20261202_saitama_s-kura-urawa-corso.jpg",
+   "source": {
+    "name": "さいたマガジン",
+    "url": "https://www.saitama-e.com/kura-urawa-corso/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "video-ce2df485",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-02",
+   "title": "A ある朝のママ",
+   "caption": "富士見エリアのWolly、はじまりました。子育て情報とスキマバイトが、LINEひとつで。\nLINEで友だち追加👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/ce2df485.mp4",
+   "file": "media/videos/ce2df485.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/ce2df485.jpg",
+   "size": "1080x1920",
+   "seconds": 25.5,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": ""
+  },
+  {
+   "id": "video-3aa54de0",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-02",
+   "title": "C 地図の旅",
+   "caption": "富士見エリアのWolly、はじまりました。子育て情報とスキマバイトが、LINEひとつで。\nLINEで友だち追加👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/3aa54de0.mp4",
+   "file": "media/videos/3aa54de0.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/3aa54de0.jpg",
+   "size": "1080x1920",
+   "seconds": 25.5,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": ""
+  },
+  {
+   "id": "flyer-e7450ad4",
+   "type": "flyer",
+   "area": "さいたま市",
+   "category": "チラシ",
+   "date": "2026-12-01",
+   "title": "Wolly街ナビ チラシ（さいたま市）",
+   "caption": "さいたま市の子育て情報が、LINEひとつでまとまる「Wolly街ナビ」。ゴミの日・天気・保育園・病院・イベントまで、毎日のくらしに。\nLINEで友だち追加👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/flyers/4e95936d.jpg",
+    "https://wolly-spot.github.io/wolly-sns/media/flyers/9f8febca.jpg"
+   ],
+   "use": [
+    "Instagram（複数枚の投稿）",
+    "Facebook",
+    "公式LINE のメッセージ（画像）"
+   ]
+  },
+  {
+   "id": "flyer-22bc4a6c",
+   "type": "flyer",
+   "area": "富士見エリア",
+   "category": "チラシ",
+   "date": "2026-12-01",
+   "title": "Wolly街ナビ チラシ（富士見エリア）",
+   "caption": "富士見市・ふじみ野市・三芳町の子育て情報が、LINEひとつでまとまる「Wolly街ナビ」。ゴミの日・天気・保育園・病院・イベントまで、毎日のくらしに。\nLINEで友だち追加👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/flyers/a4fb1c04.jpg",
+    "https://wolly-spot.github.io/wolly-sns/media/flyers/e87b9cd0.jpg"
+   ],
+   "use": [
+    "Instagram（複数枚の投稿）",
+    "Facebook",
+    "公式LINE のメッセージ（画像）"
+   ]
+  }
+ ]
+}
