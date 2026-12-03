@@ -1,6 +1,6 @@
 {
- "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画 / flyer=チラシ。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-03T10:17:08",
+ "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
+ "updated": "2026-12-03T10:36:04",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
   {
@@ -180,6 +180,7 @@
    "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_A_%E3%81%82%E3%82%8B%E6%9C%9D%E3%81%AE%E3%83%9E%E3%83%9E.mp4",
    "file": "media/videos/富士見エリア_紹介動画_A_ある朝のママ.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_A_%E3%81%82%E3%82%8B%E6%9C%9D%E3%81%AE%E3%83%9E%E3%83%9E.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_A_%E3%81%82%E3%82%8B%E6%9C%9D%E3%81%AE%E3%83%9E%E3%83%9E_still.jpg",
    "size": "1080x1920",
    "seconds": 25.6,
    "use": [
@@ -210,6 +211,7 @@
    "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_C_%E5%9C%B0%E5%9B%B3%E3%81%AE%E6%97%85.mp4",
    "file": "media/videos/富士見エリア_紹介動画_C_地図の旅.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_C_%E5%9C%B0%E5%9B%B3%E3%81%AE%E6%97%85.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_C_%E5%9C%B0%E5%9B%B3%E3%81%AE%E6%97%85_still.jpg",
    "size": "1080x1920",
    "seconds": 25.6,
    "use": [
@@ -239,6 +241,7 @@
    "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_1%E5%91%A8%E7%9B%AE.mp4",
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-02_イベント_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_1%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_1%E5%91%A8%E7%9B%AE_still.jpg",
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -268,6 +271,7 @@
    "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_1%E5%91%A8%E7%9B%AE.mp4",
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-02_保育園幼稚園_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_1%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_1%E5%91%A8%E7%9B%AE_still.jpg",
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -297,6 +301,7 @@
    "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E5%85%AC%E5%9C%92_1%E5%91%A8%E7%9B%AE.mp4",
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-02_公園_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E5%85%AC%E5%9C%92_1%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E5%85%AC%E5%9C%92_1%E5%91%A8%E7%9B%AE_still.jpg",
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -326,6 +331,7 @@
    "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_1%E5%91%A8%E7%9B%AE.mp4",
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-02_妊娠出産子育て_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_1%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_1%E5%91%A8%E7%9B%AE_still.jpg",
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -355,6 +361,7 @@
    "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E6%94%AF%E6%8F%B4_1%E5%91%A8%E7%9B%AE.mp4",
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-02_支援_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E6%94%AF%E6%8F%B4_1%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E6%94%AF%E6%8F%B4_1%E5%91%A8%E7%9B%AE_still.jpg",
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -384,6 +391,7 @@
    "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_1%E5%91%A8%E7%9B%AE.mp4",
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-03_レジャー_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_1%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_1%E5%91%A8%E7%9B%AE_still.jpg",
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -413,6 +421,7 @@
    "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E4%BD%8F%E3%81%BE%E3%81%84_1%E5%91%A8%E7%9B%AE.mp4",
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-03_住まい_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E4%BD%8F%E3%81%BE%E3%81%84_1%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E4%BD%8F%E3%81%BE%E3%81%84_1%E5%91%A8%E7%9B%AE_still.jpg",
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -442,6 +451,7 @@
    "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E7%97%85%E9%99%A2_1%E5%91%A8%E7%9B%AE.mp4",
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-03_病院_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E7%97%85%E9%99%A2_1%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E7%97%85%E9%99%A2_1%E5%91%A8%E7%9B%AE_still.jpg",
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -471,6 +481,7 @@
    "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E8%B2%B7%E3%81%84%E7%89%A9_1%E5%91%A8%E7%9B%AE.mp4",
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-03_買い物_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E8%B2%B7%E3%81%84%E7%89%A9_1%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E8%B2%B7%E3%81%84%E7%89%A9_1%E5%91%A8%E7%9B%AE_still.jpg",
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -500,6 +511,7 @@
    "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E9%98%B2%E7%81%BD_1%E5%91%A8%E7%9B%AE.mp4",
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-03_防災_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E9%98%B2%E7%81%BD_1%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E9%98%B2%E7%81%BD_1%E5%91%A8%E7%9B%AE_still.jpg",
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -510,6 +522,232 @@
     "公式LINE のメッセージ（動画）"
    ],
    "memo": "チラシ：画面には「ここ！」を1つ（例「1時間ごとの天気」） / 動画相談：大きなアイコンを1つそえて、何の話かひと目でわかるように / 共通：街ナビにあることだけ（避難所は出さない）"
+  },
+  {
+   "id": "video-7b515078",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-03",
+   "title": "A ある朝のママ",
+   "caption": "さいたま市のママへ☀️\n朝の天気とゴミの日、保育園さがし、もらえるお金、週末の公園、習い事。\nWolly街ナビなら、ひとつで見られるよ。\n\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_A_%E3%81%82%E3%82%8B%E6%9C%9D%E3%81%AE%E3%83%9E%E3%83%9E.mp4",
+   "file": "media/videos/さいたま市_紹介動画_A_ある朝のママ.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_A_%E3%81%82%E3%82%8B%E6%9C%9D%E3%81%AE%E3%83%9E%E3%83%9E.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_A_%E3%81%82%E3%82%8B%E6%9C%9D%E3%81%AE%E3%83%9E%E3%83%9E_still.jpg",
+   "size": "1080x1920",
+   "seconds": 25.6,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "さいたま市の紹介動画（12/03）。音楽つき・静止画つき"
+  },
+  {
+   "id": "video-5177b44b",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-03",
+   "title": "B 質問からはじまる",
+   "caption": "さいたま市のママへ🤔\n近くの小児科は？子どもの歯科健診は？保活のコツは？小学校のことは？\n気になることを、Wolly街ナビにまとめたよ。\n\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_B_%E8%B3%AA%E5%95%8F%E3%81%8B%E3%82%89%E3%81%AF%E3%81%98%E3%81%BE%E3%82%8B.mp4",
+   "file": "media/videos/さいたま市_紹介動画_B_質問からはじまる.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_B_%E8%B3%AA%E5%95%8F%E3%81%8B%E3%82%89%E3%81%AF%E3%81%98%E3%81%BE%E3%82%8B.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_B_%E8%B3%AA%E5%95%8F%E3%81%8B%E3%82%89%E3%81%AF%E3%81%98%E3%81%BE%E3%82%8B_still.jpg",
+   "size": "1080x1920",
+   "seconds": 25.6,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "さいたま市の紹介動画（12/03）。音楽つき・静止画つき"
+  },
+  {
+   "id": "video-92a0d95d",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-03",
+   "title": "C はじめてのママ",
+   "caption": "さいたま市のママへ🍼\n赤ちゃんのこと、なにからすればいいか迷うよね。\nやること・もらえるお金・産後ケア・近くの病院を、Wolly街ナビでじゅんばんに見てみてね。\n\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_C_%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%9E%E3%83%9E.mp4",
+   "file": "media/videos/さいたま市_紹介動画_C_はじめてのママ.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_C_%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%9E%E3%83%9E.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_C_%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%9E%E3%83%9E_still.jpg",
+   "size": "1080x1920",
+   "seconds": 25.6,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "さいたま市の紹介動画（12/03）。音楽つき・静止画つき"
+  },
+  {
+   "id": "video-2fc3af44",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-03",
+   "title": "D 保活ママ",
+   "caption": "さいたま市のママへ🏫\n保活のじゅんばん、10区の預け先マップ、さいたま市の資料から集めたコツ。\n保育園のこと、Wolly街ナビで少しずつ進めてみてね。\n\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_D_%E4%BF%9D%E6%B4%BB%E3%83%9E%E3%83%9E.mp4",
+   "file": "media/videos/さいたま市_紹介動画_D_保活ママ.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_D_%E4%BF%9D%E6%B4%BB%E3%83%9E%E3%83%9E.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_D_%E4%BF%9D%E6%B4%BB%E3%83%9E%E3%83%9E_still.jpg",
+   "size": "1080x1920",
+   "seconds": 25.6,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "さいたま市の紹介動画（12/03）。音楽つき・静止画つき"
+  },
+  {
+   "id": "video-545dd333",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-03",
+   "title": "E 週末おでかけ",
+   "caption": "さいたま市のママへ☀️\n週末どこ行こう？駐車場がある公園、おでかけスポット、今週のイベント、習い事の教室。\nWolly街ナビでさがしてみてね。\n\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_E_%E9%80%B1%E6%9C%AB%E3%81%8A%E3%81%A7%E3%81%8B%E3%81%91.mp4",
+   "file": "media/videos/さいたま市_紹介動画_E_週末おでかけ.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_E_%E9%80%B1%E6%9C%AB%E3%81%8A%E3%81%A7%E3%81%8B%E3%81%91.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_E_%E9%80%B1%E6%9C%AB%E3%81%8A%E3%81%A7%E3%81%8B%E3%81%91_still.jpg",
+   "size": "1080x1920",
+   "seconds": 25.6,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "さいたま市の紹介動画（12/03）。音楽つき・静止画つき"
+  },
+  {
+   "id": "monchan-2026-12-03-1",
+   "type": "monchan",
+   "area": "さいたま市",
+   "category": "Monちゃん",
+   "date": "2026-12-03",
+   "title": "子育て支援センター親子でふらっとね",
+   "caption": "さいたま市のママへ\nママ同士でおしゃべりしたいな\n子育て支援センター親子でふらっとね🐾\n\n✓ さいたま市内69か所を地図で\n✓ 家から近い順にわかる\n✓ 親子で遊べて、子育ての相談も\n\nWolly街ナビで「交流施設」をタップしてね。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Monちゃん"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/monchan/2026-12-03_1.jpg"
+   ],
+   "use": [
+    "Instagram（フィード）",
+    "Facebook",
+    "Threads",
+    "公式LINE のメッセージ（画像）"
+   ]
+  },
+  {
+   "id": "monchan-2026-12-03-2",
+   "type": "monchan",
+   "area": "富士見エリア",
+   "category": "Monちゃん",
+   "date": "2026-12-03",
+   "title": "3つの市町の公園を地図でさがせるよ",
+   "caption": "富士見エリアのママへ\n週末、どの公園に行く？\n3つの市町の公園を地図でさがせるよ🐾\n\n✓ 富士見・ふじみ野・三芳の229公園\n✓ トイレのある公園は54か所\n✓ 広い公園は17か所\n\nWolly街ナビで「公園」をタップしてね。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Monちゃん"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/monchan/2026-12-03_2.jpg"
+   ],
+   "use": [
+    "Instagram（フィード）",
+    "Facebook",
+    "Threads",
+    "公式LINE のメッセージ（画像）"
+   ]
+  },
+  {
+   "id": "monchan-2026-12-03-3",
+   "type": "monchan",
+   "area": "さいたま市",
+   "category": "Monちゃん",
+   "date": "2026-12-03",
+   "title": "1歳6か月と3歳の歯科健診は無料",
+   "caption": "さいたま市のママへ\n歯医者さん、どうしよう？\n1歳6か月と3歳の歯科健診は無料🐾\n\n✓ 1歳6か月・3歳のお子さんが対象\n✓ 費用は無料（0円）\n✓ 受け方・持ち物もまとめたよ\n\nWolly街ナビで「健診・病院」をタップしてね。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Monちゃん"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/monchan/2026-12-03_3.jpg"
+   ],
+   "use": [
+    "Instagram（フィード）",
+    "Facebook",
+    "Threads",
+    "公式LINE のメッセージ（画像）"
+   ]
   },
   {
    "id": "fujimi-s-fujimino-usagihouse",
