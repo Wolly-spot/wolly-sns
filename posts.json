@@ -1,8 +1,166 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画 / flyer=チラシ。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-02T22:15:56",
+ "updated": "2026-12-03T09:30:21",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "fujimi-n-fujimi-music-hanabi",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "ニュース",
+   "date": "2026-12-03 09:30",
+   "title": "びん沼でミュージック花火（12/26）",
+   "caption": "びん沼でミュージック花火（12/26）\n\n宝探しやステージのあと、17時半から花火が上がるよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：富士見市）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261203_fujimi_n-fujimi-music-hanabi.jpg"
+   ],
+   "file": "media/posts/20261203_fujimi_n-fujimi-music-hanabi.jpg",
+   "source": {
+    "name": "富士見市",
+    "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/sangyo/hanabi2026.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-e-mizuko-wreath",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-03 09:30",
+   "title": "水子貝塚でクリスマスリース作り（12/12）",
+   "caption": "水子貝塚でクリスマスリース作り（12/12）\n\n材料費100円、当日先着15人ずつだよ。小学生から、未就学児は大人といっしょにね。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：富士見市）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261203_fujimi_e-mizuko-wreath.jpg"
+   ],
+   "file": "media/posts/20261203_fujimi_e-mizuko-wreath.jpg",
+   "source": {
+    "name": "富士見市",
+    "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/mizukokaiduka/event/muse-land.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-e-stella-mandolin",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-03 09:30",
+   "title": "マンドリンの演奏会（12/6）無料",
+   "caption": "マンドリンの演奏会（12/6）無料\n\nステラ・ウェストで5つの団体が演奏するよ。14時から、気軽に聞きに行ってね。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：号外NET 富士見市・ふじみ野市）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261203_fujimi_e-stella-mandolin.jpg"
+   ],
+   "file": "media/posts/20261203_fujimi_e-stella-mandolin.jpg",
+   "source": {
+    "name": "号外NET 富士見市・ふじみ野市",
+    "url": "https://fujimi-fujimino.goguynet.jp/2026/12/03/mandorinfesta/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-n-seiboryoku-boushi",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "ニュース",
+   "date": "2026-12-03 09:30",
+   "title": "こども性暴力防止法が12/25から始まるよ",
+   "caption": "こども性暴力防止法が12/25から始まるよ\n\n学校や保育などで子どもを守るしくみ。市のページで内容を確かめてね\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：さいたま市）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261203_saitama_n-seiboryoku-boushi.jpg"
+   ],
+   "file": "media/posts/20261203_saitama_n-seiboryoku-boushi.jpg",
+   "source": {
+    "name": "さいたま市",
+    "url": "https://www.city.saitama.lg.jp/003/001/009/p132838.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-sankaku-xmas-concert",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-03 09:30",
+   "title": "0歳からのクリスマスコンサート（12/13）",
+   "caption": "0歳からのクリスマスコンサート（12/13）\n\n浦和のカフェでピアノとクラリネット。リトミックも。要予約\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：いこーよ）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261203_saitama_e-sankaku-xmas-concert.jpg"
+   ],
+   "file": "media/posts/20261203_saitama_e-sankaku-xmas-concert.jpg",
+   "source": {
+    "name": "いこーよ",
+    "url": "https://iko-yo.net/events/611150"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "fujimi-s-fujimino-usagihouse",
    "type": "post",
