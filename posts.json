@@ -1,8 +1,197 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-03T21:30:00",
+ "updated": "2026-12-04T09:30:00",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "fujimi-s-chocozap-mizuhodai",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "お店情報",
+   "date": "2026-12-04 09:30",
+   "title": "「chocoZAP みずほ台二丁目」11/25オープン",
+   "caption": "「chocoZAP みずほ台二丁目」11/25オープン\n\n東みずほ台の24時間ジムだよ。すきま時間に通えるね。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：号外NET 富士見市・ふじみ野市）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261204_fujimi_s-chocozap-mizuhodai.jpg"
+   ],
+   "file": "media/posts/20261204_fujimi_s-chocozap-mizuhodai.jpg",
+   "source": {
+    "name": "号外NET 富士見市・ふじみ野市",
+    "url": "https://fujimi-fujimino.goguynet.jp/2026/11/16/chocozapmizuhodai2cyoume-3/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-s-kakigoya-aeon",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "お店情報",
+   "date": "2026-12-04 09:30",
+   "title": "イオンタウンふじみ野に出張カキ小屋（〜12/23）",
+   "caption": "イオンタウンふじみ野に出張カキ小屋（〜12/23）\n\n炭火で焼く牡蠣だよ。未就学児は席代無料だって。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：号外NET 富士見市・ふじみ野市）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261204_fujimi_s-kakigoya-aeon.jpg"
+   ],
+   "file": "media/posts/20261204_fujimi_s-kakigoya-aeon.jpg",
+   "source": {
+    "name": "号外NET 富士見市・ふじみ野市",
+    "url": "https://fujimi-fujimino.goguynet.jp/2026/11/15/kakigoya/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-e-lalaport-kenko-sleep",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-04 09:30",
+   "title": "ららぽーとで健康イベント（12/6）",
+   "caption": "ららぽーとで健康イベント（12/6）\n\n3市町合同だよ。AEDや心肺蘇生の体験もできるから寄ってみてね。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：ららぽーと富士見）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261204_fujimi_e-lalaport-kenko-sleep.jpg"
+   ],
+   "file": "media/posts/20261204_fujimi_e-lalaport-kenko-sleep.jpg",
+   "source": {
+    "name": "ららぽーと富士見",
+    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3702975.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-haihai-race-kawaguchi",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-04 09:30",
+   "title": "イオンモール川口でハイハイレース（12/8）無料",
+   "caption": "イオンモール川口でハイハイレース（12/8）無料\n\n歩く前の赤ちゃんが対象。申込みが必要だよ。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：イオンモール川口）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261204_saitama_e-haihai-race-kawaguchi.jpg"
+   ],
+   "file": "media/posts/20261204_saitama_e-haihai-race-kawaguchi.jpg",
+   "source": {
+    "name": "イオンモール川口",
+    "url": "https://kawaguchi.aeonmall.jp/event/d3d76e31-af50-4868-966c-19280faf9002"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-hajimete-planetarium",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-04 09:30",
+   "title": "青少年宇宙科学館 はじめてのプラネタリウム（12/5）",
+   "caption": "青少年宇宙科学館 はじめてのプラネタリウム（12/5）\n\n小さな子と見られる回。泣いても大丈夫。12時から、子ども200円。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：さいたま市青少年宇宙科学館）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261204_saitama_e-hajimete-planetarium.jpg"
+   ],
+   "file": "media/posts/20261204_saitama_e-hajimete-planetarium.jpg",
+   "source": {
+    "name": "さいたま市青少年宇宙科学館",
+    "url": "https://www.city.saitama.lg.jp/kagakukan/planetarium/p096661.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-shobo-fair-yono",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-04 09:30",
+   "title": "イオンモール与野で消防ふれあいフェア（12/5）",
+   "caption": "イオンモール与野で消防ふれあいフェア（12/5）\n\n子ども用の防火服や消防車の乗車体験。9:30〜13:30。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：イオンモール与野）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261204_saitama_e-shobo-fair-yono.jpg"
+   ],
+   "file": "media/posts/20261204_saitama_e-shobo-fair-yono.jpg",
+   "source": {
+    "name": "イオンモール与野",
+    "url": "https://www.aeon.jp/sc/yono/event/event_e96663_as.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "fujimi-s-lalaport-gap-popup",
    "type": "post",
