@@ -1,8 +1,158 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-04T21:30:00",
+ "updated": "2026-12-05T09:40:27",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "video-b62a1f8c",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-05",
+   "title": "B ゴミの日",
+   "caption": "ゴミの日、何曜日だっけ？🗑️\n住んでいる地区のゴミの日が、Wolly街ナビですぐわかるよ。ねぼすけMonちゃんも、これでばっちり！\n\nプロフィールの公式LINEから友だち追加してね👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_B_%E3%82%B4%E3%83%9F%E3%81%AE%E6%97%A5.mp4",
+   "file": "media/videos/さいたま市_おもしろリール_B_ゴミの日.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_B_%E3%82%B4%E3%83%9F%E3%81%AE%E6%97%A5.jpg",
+   "still": null,
+   "size": "1080x1920",
+   "seconds": 20.0,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "12/05 まなさんの依頼「機能ごとに5本・音楽・動き・背景をテーマごとに変える」おもしろリール。Monちゃんは元の絵を切り分けて動かしている。曲はHeyGenの無料曲"
+  },
+  {
+   "id": "video-00f5d3bd",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-05",
+   "title": "C 公園",
+   "caption": "週末、どこの公園に行こう？🌳\nWolly街ナビなら、駐車場のある公園が地図でわかるよ。Monちゃんも大はしゃぎ！\n\nプロフィールの公式LINEから友だち追加してね👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_C_%E5%85%AC%E5%9C%92.mp4",
+   "file": "media/videos/さいたま市_おもしろリール_C_公園.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_C_%E5%85%AC%E5%9C%92.jpg",
+   "still": null,
+   "size": "1080x1920",
+   "seconds": 20.0,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "12/05 まなさんの依頼「機能ごとに5本・音楽・動き・背景をテーマごとに変える」おもしろリール。Monちゃんは元の絵を切り分けて動かしている。曲はHeyGenの無料曲"
+  },
+  {
+   "id": "video-45366a29",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-05",
+   "title": "D 習い事",
+   "caption": "習い事、なにがいいかな？🎹⚽\nWolly街ナビで、地域の習い事をさがせるよ。Monちゃんはノリノリでダンス中！\n\nプロフィールの公式LINEから友だち追加してね👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_D_%E7%BF%92%E3%81%84%E4%BA%8B.mp4",
+   "file": "media/videos/さいたま市_おもしろリール_D_習い事.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_D_%E7%BF%92%E3%81%84%E4%BA%8B.jpg",
+   "still": null,
+   "size": "1080x1920",
+   "seconds": 20.0,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "12/05 まなさんの依頼「機能ごとに5本・音楽・動き・背景をテーマごとに変える」おもしろリール。Monちゃんは元の絵を切り分けて動かしている。曲はHeyGenの無料曲"
+  },
+  {
+   "id": "video-d966acca",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-05",
+   "title": "E 予防接種",
+   "caption": "次の予防接種、いつだっけ？🗓️\nWolly街ナビの予防接種スケジュールは、お子さんの生まれた年月を入れると「いまの時期」がわかるよ。\n\nプロフィールの公式LINEから友だち追加してね👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_E_%E4%BA%88%E9%98%B2%E6%8E%A5%E7%A8%AE.mp4",
+   "file": "media/videos/さいたま市_おもしろリール_E_予防接種.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_E_%E4%BA%88%E9%98%B2%E6%8E%A5%E7%A8%AE.jpg",
+   "still": null,
+   "size": "1080x1920",
+   "seconds": 20.0,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "12/05 まなさんの依頼「機能ごとに5本・音楽・動き・背景をテーマごとに変える」おもしろリール。Monちゃんは元の絵を切り分けて動かしている。曲はHeyGenの無料曲"
+  },
+  {
+   "id": "video-ba4f5a7e",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-05",
+   "title": "F 近くの小児科",
+   "caption": "近くの小児科、どこだろう？🔍\nWolly街ナビなら、近い順に地図でさがせるよ。たんていMonちゃんも、みつけたみたい！\n\nプロフィールの公式LINEから友だち追加してね👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_F_%E8%BF%91%E3%81%8F%E3%81%AE%E5%B0%8F%E5%85%90%E7%A7%91.mp4",
+   "file": "media/videos/さいたま市_おもしろリール_F_近くの小児科.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_F_%E8%BF%91%E3%81%8F%E3%81%AE%E5%B0%8F%E5%85%90%E7%A7%91.jpg",
+   "still": null,
+   "size": "1080x1920",
+   "seconds": 20.0,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "12/05 まなさんの依頼「機能ごとに5本・音楽・動き・背景をテーマごとに変える」おもしろリール。Monちゃんは元の絵を切り分けて動かしている。曲はHeyGenの無料曲"
+  },
   {
    "id": "fujimi-s-lalaport-pokeca-popup",
    "type": "post",
