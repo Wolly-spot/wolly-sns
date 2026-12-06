@@ -1,8 +1,101 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-06T10:24:01",
+ "updated": "2026-12-06T21:30:00",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "saitama-e-kawagoe-lib-nishi-xmas",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-06 21:30",
+   "title": "川越・西図書館のおはなし会（12/13）無料",
+   "caption": "川越・西図書館のおはなし会（12/13）無料\n\nクリスマス前の絵本と紙芝居。申込みなしで参加できるよ\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：川越市立図書館）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261206_saitama_e-kawagoe-lib-nishi-xmas.jpg"
+   ],
+   "file": "media/posts/20261206_saitama_e-kawagoe-lib-nishi-xmas.jpg",
+   "source": {
+    "name": "川越市立図書館",
+    "url": "https://www.kawagoe-lib.jp/event/?id=93"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-cocoon-paypay-2026",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-06 21:30",
+   "title": "コクーンの飲食でPayPay最大50%戻し（12/12〜21）",
+   "caption": "コクーンの飲食でPayPay最大50%戻し（12/12〜21）\n\n対象の飲食店で払うとポイントが戻るよ。上限500pt\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：コクーンシティ）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261206_saitama_e-cocoon-paypay-2026.jpg"
+   ],
+   "file": "media/posts/20261206_saitama_e-cocoon-paypay-2026.jpg",
+   "source": {
+    "name": "コクーンシティ",
+    "url": "https://www.cocooncity.jp/event/detail/2898"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-cocoon-xmas-ws-2026",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-06 21:30",
+   "title": "コクーンでクリスマス工作（12/12・19）",
+   "caption": "コクーンでクリスマス工作（12/12・19）\n\n木のオーナメントやツリー作り。500円〜、3歳から楽しめるよ\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：コクーンシティ）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261206_saitama_e-cocoon-xmas-ws-2026.jpg"
+   ],
+   "file": "media/posts/20261206_saitama_e-cocoon-xmas-ws-2026.jpg",
+   "source": {
+    "name": "コクーンシティ",
+    "url": "https://www.cocooncity.jp/event/detail/2930"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "video-0aea7a84",
    "type": "video",
