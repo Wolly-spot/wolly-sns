@@ -1,8 +1,135 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-06T21:30:00",
+ "updated": "2026-12-07T09:30:00",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "fujimi-s-avail-vivamall-oi",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "お店情報",
+   "date": "2026-12-07 09:30",
+   "title": "ビバモール埼玉大井に「アベイル」12/16",
+   "caption": "ビバモール埼玉大井に「アベイル」12/16\n\n服や雑貨のアベイルが12/16にオープンするよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：号外NET 富士見市・ふじみ野市）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261207_fujimi_s-avail-vivamall-oi.jpg"
+   ],
+   "file": "media/posts/20261207_fujimi_s-avail-vivamall-oi.jpg",
+   "source": {
+    "name": "号外NET 富士見市・ふじみ野市",
+    "url": "https://fujimi-fujimino.goguynet.jp/2026/12/07/avail-2/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-e-aeon-snowdome-1220",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-07 09:30",
+   "title": "スノードームを作ろう（12/20）",
+   "caption": "スノードームを作ろう（12/20）\n\nキラキラのスノードーム作りだよ。お買い物レシートで参加、先着80名だよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：イオンタウンふじみ野）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261207_fujimi_e-aeon-snowdome-1220.jpg"
+   ],
+   "file": "media/posts/20261207_fujimi_e-aeon-snowdome-1220.jpg",
+   "source": {
+    "name": "イオンタウンふじみ野",
+    "url": "https://www.aeontown.co.jp/fujimino/event/detail/?id=022936"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-e-aeon-santa-1219",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-07 09:30",
+   "title": "サンタさんと撮影会（12/19）無料",
+   "caption": "サンタさんと撮影会（12/19）無料\n\nイオンタウンふじみ野にサンタが来るよ。撮影券は当日先着25組だよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：イオンタウンふじみ野）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261207_fujimi_e-aeon-santa-1219.jpg"
+   ],
+   "file": "media/posts/20261207_fujimi_e-aeon-santa-1219.jpg",
+   "source": {
+    "name": "イオンタウンふじみ野",
+    "url": "https://www.aeontown.co.jp/fujimino/event/detail/?id=023080"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-minuma-xmas-photo",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-07 09:30",
+   "title": "見沼の森でクリスマス撮影会（12/21）",
+   "caption": "見沼の森でクリスマス撮影会（12/21）\n\nお花とツリーのフォトブースで子どもを撮ってもらえるよ。要予約\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：いこーよ）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261207_saitama_e-minuma-xmas-photo.jpg"
+   ],
+   "file": "media/posts/20261207_saitama_e-minuma-xmas-photo.jpg",
+   "source": {
+    "name": "いこーよ",
+    "url": "https://iko-yo.net/events/610809"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "saitama-e-kawagoe-lib-nishi-xmas",
    "type": "post",
