@@ -1,6 +1,6 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-08T09:33:41",
+ "updated": "2026-12-08T10:28:48",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
   {
@@ -32,6 +32,265 @@
     "Facebook",
     "Threads",
     "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "video-b9346fce",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-08",
+   "title": "2026-12-08 イベント 2周目",
+   "caption": "富士見エリアのママへ\n親子で、クリスマスの工作したいな。\nWolly街ナビの「イベント」で「子ども向け」をえらぶと、ふじみ野市の「スノードームを作ろう」（12/20）や「クリスマス撮影会」（12/13）が出てくるよ。\n「予定に」を押しておくと、わすれにくいかも。冬休みの前に見返せるよう、保存しておいてね。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_2%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/富士見エリア_街ナビ説明_2026-12-08_イベント_2周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_2%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "size": "1080x1920",
+   "seconds": 16.5,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：問いかけは生活の場面から（親子で工作） / 動画相談：町の具体を早めに出す（ふじみ野市・12/20・12/13） / チラシ：画面の写真には「ここ！」を1つだけ"
+  },
+  {
+   "id": "video-666d958c",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-08",
+   "title": "2026-12-08 公園 2周目",
+   "caption": "富士見エリアのママへ\n思いきり走りまわれる、広い公園あるかな？\nWolly街ナビの「公園」では、公園のカードをスライドすると、1ha以上の広い公園がならんでいるよ。\n富士見市のびん沼自然公園はトイレ・駐車場、山崎公園はトイレ・水遊びの印がついてるよ。\n週末のおでかけ前に見返せるよう、保存しておくと便利かも。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E5%85%AC%E5%9C%92_2%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/富士見エリア_街ナビ説明_2026-12-08_公園_2周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E5%85%AC%E5%9C%92_2%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E5%85%AC%E5%9C%92_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "size": "1080x1920",
+   "seconds": 16.5,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：町の具体を早めに出す（びん沼自然公園・山崎公園） / 動画相談：問いかけはママの本音から（思いきり走りまわれる） / チラシ：数字は大きく、単位は小さく（1ha〜）"
+  },
+  {
+   "id": "video-01e6107f",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-08",
+   "title": "2026-12-08 支援 2周目",
+   "caption": "富士見エリアのママへ\n買い物の日、子どもとひと休みできる場所あるかな？\nWolly街ナビの「交流施設」には、ららぽーと富士見の中にある子育て支援センター「すーちゃん」（山室）がのっているよ。\nあいているのは月〜金の9:30〜12:00・13:00〜15:30。地図・道順や電話もワンタップだよ。\n開く日は変わることもあるから、行く前にたしかめてね。お買い物の前に見返せるよう、保存しておくと便利かも。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E6%94%AF%E6%8F%B4_2%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/富士見エリア_街ナビ説明_2026-12-08_支援_2周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E6%94%AF%E6%8F%B4_2%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E6%94%AF%E6%8F%B4_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "size": "1080x1920",
+   "seconds": 16.5,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：問いかけは生活の場面から（買い物の日） / 動画相談：町の具体を早めに出す（ららぽーと富士見・山室） / 動画相談：1本で伝える発見は1つだけ（ららぽーとの中の支援センター）"
+  },
+  {
+   "id": "video-b231490c",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-08",
+   "title": "2026-12-08 イベント 3周目",
+   "caption": "さいたま市のママへ\n0歳の子とも行けるクリスマスのイベントあるかな？\nWolly街ナビの「イベント」で「子ども向け」をえらぶと、浦和区の「0歳からのクリスマスコンサート」（12/13）や、北区の「見沼の森でクリスマス撮影会」（12/21）が出てくるよ。\nイベントは毎日 朝と夕方に新しくなるよ。12月の予定を立てる前に見返せるよう、保存しておくと便利かも。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_3%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/さいたま市_街ナビ説明_2026-12-08_イベント_3周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_3%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "size": "1080x1920",
+   "seconds": 16.5,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：問いかけはママの本音や生活の場面から（0歳の子と・クリスマス） / 動画相談：町の具体を早めに出す（浦和区・北区・日にち） / 動画相談：見せるものは2〜3個だけ"
+  },
+  {
+   "id": "video-57857fe0",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-08",
+   "title": "2026-12-08 公園 3周目",
+   "caption": "さいたま市のママへ\nまだ小さい子と、行きやすい公園あるかな？\nWolly街ナビの「公園」に、小さい子と行きやすい公園として大宮区の大平公園がのっているよ。\n駐車場は18台で無料、遊具は1〜3さい向きで、見通しがよくて見守りやすいみたい。\n公園のカードには気をつけることものってるから、おでかけの前に見返せるよう保存しておくと便利かも。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E5%85%AC%E5%9C%92_3%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/さいたま市_街ナビ説明_2026-12-08_公園_3周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E5%85%AC%E5%9C%92_3%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E5%85%AC%E5%9C%92_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：町の具体を早めに出す（大宮区の大平公園・18台） / 動画相談：1本で伝える発見は1つだけ（小さい子と行きやすい公園） / チラシ：数字は大きく、単位は小さく（18台・1〜3さい）"
+  },
+  {
+   "id": "video-3045b6a2",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-08",
+   "title": "2026-12-08 支援 3周目",
+   "caption": "さいたま市のママへ\n朝のうちに、子どもと行けるひろばあるかな？\nWolly街ナビの「交流施設」では、家から近い子育て支援センターが、あいている時間といっしょに出てくるよ。\n桜区の菁莪保育園 子育て支援センターは朝7:30から、南区の武蔵浦和Jキッズステーションは月〜土の11:00〜16:00だよ。\n開く日は変わることもあるから、行く前に電話でたしかめてね。朝の予定を立てるときに見返せるよう、保存しておくと便利かも。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E6%94%AF%E6%8F%B4_3%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/さいたま市_街ナビ説明_2026-12-08_支援_3周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E6%94%AF%E6%8F%B4_3%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E6%94%AF%E6%8F%B4_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "size": "1080x1920",
+   "seconds": 16.5,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：問いかけは生活の場面から（朝のうちに） / 動画相談：町の具体を早めに出す（朝7:30から・桜区・南区） / 動画相談：画面の切りぬきは、カードの区切りで切る"
+  },
+  {
+   "id": "monchan-2026-12-08-1",
+   "type": "monchan",
+   "area": "さいたま市",
+   "category": "Monちゃん",
+   "date": "2026-12-08",
+   "title": "公園チェック100で行く前に確認",
+   "caption": "さいたま市のママへ\n公園に行くと、いつも何か忘れちゃう…そんなときはWolly街ナビの「公園チェック100」がよさそう🐾\n\n✓ 駐車台数・トイレ・テントOKかなど100項目\n✓ 忘れ物チェックシートにもなるよ\n✓ 駐車場がある公園は地図で27公園\n\nおでかけの前に見返せるよう、保存しておくと便利かも。\n\nWolly街ナビで「公園」をタップしてね。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Monちゃん"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/monchan/2026-12-08_1.jpg"
+   ],
+   "use": [
+    "Instagram（フィード）",
+    "Facebook",
+    "Threads",
+    "公式LINE のメッセージ（画像）"
+   ]
+  },
+  {
+   "id": "monchan-2026-12-08-2",
+   "type": "monchan",
+   "area": "富士見エリア",
+   "category": "Monちゃん",
+   "date": "2026-12-08",
+   "title": "こども食堂は3市町に28か所",
+   "caption": "富士見エリアのママへ\nこども食堂って、近くにあるのかな？Wolly街ナビには、富士見・ふじみ野・三芳のこども食堂がまとめてのっているよ🐾\n\n✓ こども食堂は3市町に28か所\n✓ 児童館（児童センター）ものってるよ\n✓ 学童は3市町に60か所\n\n家の近くをさがすときに見返せるよう、保存しておくと便利かも。\n\nWolly街ナビで「こども食堂」をタップしてね。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Monちゃん"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/monchan/2026-12-08_2.jpg"
+   ],
+   "use": [
+    "Instagram（フィード）",
+    "Facebook",
+    "Threads",
+    "公式LINE のメッセージ（画像）"
+   ]
+  },
+  {
+   "id": "monchan-2026-12-08-3",
+   "type": "monchan",
+   "area": "さいたま市",
+   "category": "Monちゃん",
+   "date": "2026-12-08",
+   "title": "市立小学校103校の学区がわかるよ",
+   "caption": "さいたま市のママへ\n小学校の学区、どこで見られるかな？Wolly街ナビの「学校をさがす」で、さいたま市立の小学校103校の学区がわかるよ🐾\n\n✓ さいたま市立の小学校は103校\n✓ 学区・人数・近くの習い事も\n✓ 中学校は市立57校\n\n引っこしや入学の前に見返せるよう、保存しておくと安心かも。\n\nWolly街ナビで「小学校」をタップしてね。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Monちゃん"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/monchan/2026-12-08_3.jpg"
+   ],
+   "use": [
+    "Instagram（フィード）",
+    "Facebook",
+    "Threads",
+    "公式LINE のメッセージ（画像）"
    ]
   },
   {
