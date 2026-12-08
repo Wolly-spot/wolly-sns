@@ -1,8 +1,39 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-07T21:30:00",
+ "updated": "2026-12-08T09:33:41",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "saitama-e-sakuratown-xmas-marche",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-08 09:33",
+   "title": "サクラタウンのクリスマスマルシェ（12/12・13）",
+   "caption": "サクラタウンのクリスマスマルシェ（12/12・13）\n\n赤ちゃんミニマルシェやスタンプラリーは無料。13日はキャラクターも来るよ。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：いこーよ）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261208_saitama_e-sakuratown-xmas-marche.jpg"
+   ],
+   "file": "media/posts/20261208_saitama_e-sakuratown-xmas-marche.jpg",
+   "source": {
+    "name": "いこーよ",
+    "url": "https://iko-yo.net/events/615858"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "fujimi-s-avail-vivamall-oi",
    "type": "post",
