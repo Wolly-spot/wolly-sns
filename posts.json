@@ -1,8 +1,134 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-08T10:28:48",
+ "updated": "2026-12-08T21:30:00",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "fujimi-s-lalaport-pecora-car",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "お店情報",
+   "date": "2026-12-08 21:30",
+   "title": "ららぽーと富士見にピザとパスタのキッチンカー",
+   "caption": "ららぽーと富士見にピザとパスタのキッチンカー\n\n「PECORA」が特別出店するよ。12/12・13・19・20にも来るよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：ららぽーと富士見）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261208_fujimi_s-lalaport-pecora-car.jpg"
+   ],
+   "file": "media/posts/20261208_fujimi_s-lalaport-pecora-car.jpg",
+   "source": {
+    "name": "ららぽーと富士見",
+    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3691386.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-e-lalaport-gap-ornament",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-08 21:30",
+   "title": "Gapでフェルトのオーナメント作り（12/12〜）",
+   "caption": "Gapでフェルトのオーナメント作り（12/12〜）\n\n3〜10歳の親子向けだよ。予約制で会員限定、12/12・13・19・20にあるよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：ららぽーと富士見）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261208_fujimi_e-lalaport-gap-ornament.jpg"
+   ],
+   "file": "media/posts/20261208_fujimi_e-lalaport-gap-ornament.jpg",
+   "source": {
+    "name": "ららぽーと富士見",
+    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3710511.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-n-seihanzai-seminar-r9",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "ニュース",
+   "date": "2026-12-08 21:30",
+   "title": "性犯罪の被害を防ぐセミナー（1/22）無料",
+   "caption": "性犯罪の被害を防ぐセミナー（1/22）無料\n\n大宮区役所で。もしもの時の相談先も学べるよ。先着30人・〆1/15。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：さいたま市）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261208_saitama_n-seihanzai-seminar-r9.jpg"
+   ],
+   "file": "media/posts/20261208_saitama_n-seihanzai-seminar-r9.jpg",
+   "source": {
+    "name": "さいたま市",
+    "url": "https://www.city.saitama.lg.jp/001/011/016/p133738.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-s-smile-hotel-omiya-nishi",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "お店情報",
+   "date": "2026-12-08 21:30",
+   "title": "大宮駅西口に「スマイルホテル」12/1オープン",
+   "caption": "大宮駅西口に「スマイルホテル」12/1オープン\n\n大宮駅西口に新しいホテル。家族の帰省やお出かけの泊まり先に。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：宮原大宮ドットコム）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261208_saitama_s-smile-hotel-omiya-nishi.jpg"
+   ],
+   "file": "media/posts/20261208_saitama_s-smile-hotel-omiya-nishi.jpg",
+   "source": {
+    "name": "宮原大宮ドットコム",
+    "url": "https://miyahara-kitaku.com/smile-hotel-omiya-nishiguchi-open/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "saitama-e-sakuratown-xmas-marche",
    "type": "post",
