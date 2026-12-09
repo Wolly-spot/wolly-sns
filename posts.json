@@ -1,6 +1,6 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-09T09:34:02",
+ "updated": "2026-12-09T10:35:35",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
   {
@@ -128,6 +128,266 @@
     "Facebook",
     "Threads",
     "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "video-cb9caa04",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-09",
+   "title": "2026-12-09 住まい 2周目",
+   "caption": "富士見エリアのママへ\n引っこしてきたら、近くの病院も園もさがしたいよね。\nWolly街ナビの下のまん中「家の近くで探す」をタップすると、マイページに登録した町（たとえば富士見市鶴瀬東）の近くから、家から近い順の地図がその場でひらくよ。\n小児科・内科や歯医者のほか、あずかりマップで保育園・幼稚園・認定こども園などもさがせるよ。エリアはマイページから変えられるよ。\n引っこしの前後に見返せるよう、保存しておくと便利かも。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E4%BD%8F%E3%81%BE%E3%81%84_2%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/富士見エリア_街ナビ説明_2026-12-09_住まい_2周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E4%BD%8F%E3%81%BE%E3%81%84_2%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E4%BD%8F%E3%81%BE%E3%81%84_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：問いかけはママの本音や生活の場面から（引っこし先の病院と園さがし） / 動画相談：町の具体を早めに出す（富士見市鶴瀬東の近くから） / チラシ：これ1つで、こんなことができる（病院も園も近い順）"
+  },
+  {
+   "id": "video-3f2f1616",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-09",
+   "title": "2026-12-09 病院 2周目",
+   "caption": "富士見エリアのママへ\n日曜の夜に子どもが熱を出すと、いま行ける病院どこだろう…ってなるよね。\nWolly街ナビのいちばん上の「子どもの急病」をタップすると、24時間・365日の#7119（大人も子どもも）や、いま診てもらえる病院を教えてくれる「あいている病院の案内」（富士見市・ふじみ野市・三芳町）がすぐ出てくるよ。\n子どもの夜間の病院も、登録した住所から近い順にならぶよ（富士見市鶴瀬東ならイムス富士見総合病院が1.5km）。\n夜にさっと開けるよう、保存しておくと安心かも。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E7%97%85%E9%99%A2_2%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/富士見エリア_街ナビ説明_2026-12-09_病院_2周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E7%97%85%E9%99%A2_2%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E7%97%85%E9%99%A2_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：問いかけはママの本音や生活の場面から（日曜の夜の熱） / 動画相談：町の具体を早めに出す（富士見市・ふじみ野市・三芳町、イムス富士見総合病院 1.5km） / チラシ：画面の写真には「ここ！」を1つだけ（いま診てもらえる病院）"
+  },
+  {
+   "id": "video-500c9ef7",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-09",
+   "title": "2026-12-09 防災 2周目",
+   "caption": "富士見エリアのママへ\n雨の朝の通園、電車がおくれていないかも気になるよね。\nWolly街ナビのいちばん上の「けさのカード」をタップすると、いまの天気と気温が大きく出て、東武東上線の遅れ（鶴瀬駅・みずほ台駅の路線）もひと目でわかるよ。\n「日が暮れるのが早い時期。帰りは足もとに気をつけてね」なんてひとことも出るよ。\n雨の朝にさっと見られるよう、保存しておくと便利かも。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E9%98%B2%E7%81%BD_2%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/富士見エリア_街ナビ説明_2026-12-09_防災_2周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E9%98%B2%E7%81%BD_2%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E9%98%B2%E7%81%BD_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：問いかけはママの本音や生活の場面から（雨の朝の通園） / 動画相談：町の具体を早めに出す（東武東上線・鶴瀬駅・みずほ台駅） / チラシ：アイコンをたっぷり（電車・かさ）"
+  },
+  {
+   "id": "video-dc818568",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-09",
+   "title": "2026-12-09 住まい 3周目",
+   "caption": "さいたま市のママへ\n引っこしてきたばかりだと、耳鼻科や眼科ってどこにあるのかわからないよね。\nWolly街ナビの下のまん中「家の近くで探す」をタップすると、マイページに登録した町（たとえば浦和区高砂）の近くから、家から近い順の地図がその場でひらくよ。\n小児科・歯医者のほか、耳鼻科・眼科・皮膚科・形成外科もタップひとつ。\n急に必要になったときのために、保存しておくと安心かも。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E4%BD%8F%E3%81%BE%E3%81%84_3%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/さいたま市_街ナビ説明_2026-12-09_住まい_3周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E4%BD%8F%E3%81%BE%E3%81%84_3%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E4%BD%8F%E3%81%BE%E3%81%84_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：問いかけはママの本音や生活の場面から（引っこし先の病院さがし） / 動画相談：見せるものは2〜3個だけ（町の近くから・耳鼻科と眼科・皮膚科と形成外科） / チラシ：ふつうの検索とのちがいを1行で（自分で調べる ↔ 家から近い順にひらく）"
+  },
+  {
+   "id": "video-45ce567c",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-09",
+   "title": "2026-12-09 病院 3周目",
+   "caption": "さいたま市のママへ\n夜中に子どもが熱を出したら、どこに電話しよう…ってあわてちゃうよね。\nWolly街ナビのいちばん上の「子どもの急病」をタップすると、さいたま市子ども急患電話相談（平日17時〜翌9時／土日祝 9時〜翌9時）と、24時間・365日の#8000がすぐ出てくるよ。\n休日・夜間の急患診療所も、登録した住所から近い順にならぶよ（浦和区高砂なら浦和休日急患診療所が1.2km）。\n夜にさっと開けるよう、保存しておくと安心かも。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E7%97%85%E9%99%A2_3%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/さいたま市_街ナビ説明_2026-12-09_病院_3周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E7%97%85%E9%99%A2_3%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E7%97%85%E9%99%A2_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：問いかけはママの本音や生活の場面から（夜中の熱） / 動画相談：町の具体を早めに出す（さいたま市子ども急患電話相談・浦和休日急患診療所 1.2km） / チラシ：画面の写真には「ここ！」を1つだけ（#8000もすぐ）"
+  },
+  {
+   "id": "video-9418caf6",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-09",
+   "title": "2026-12-09 防災 3周目",
+   "caption": "さいたま市のママへ\n雨の日の帰り道、子どもと歩くときはちょっとドキドキするよね。\nWolly街ナビのいちばん上の天気をタップすると、きょうは「水たまりジャンプ日和（子ども目線）」と、日が暮れるのが早い時期だから足もとに気をつけてね、のひとことが出ていたよ。\n雨のふる確率と雨の量（mm）も1時間ごとに見られて、JRの運行状況へもすぐ行けるよ。\n雨の朝にさっと見返せるよう、保存しておくと便利かも。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E9%98%B2%E7%81%BD_3%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/さいたま市_街ナビ説明_2026-12-09_防災_3周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E9%98%B2%E7%81%BD_3%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E9%98%B2%E7%81%BD_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：問いかけはママの本音や生活の場面から（雨の日の帰り道） / 動画相談：1本で伝える発見は1つだけ（子ども目線のひとこと） / チラシ：アイコンをたっぷり（雨のしずく・電車）"
+  },
+  {
+   "id": "monchan-2026-12-09-1",
+   "type": "monchan",
+   "area": "富士見エリア",
+   "category": "Monちゃん",
+   "date": "2026-12-09",
+   "title": "しめきりが近いとお知らせが届くよ",
+   "caption": "富士見エリアのママへ\n申しこみのしめきり、うっかり忘れそう…そんなときはWolly街ナビの「Wollyからのお知らせ」がよさそう🐾\n\n✓ 入学準備のお金の申しこみ〆12/15\n✓ 時期が決まったら届く「お得」のお知らせも\n✓ えらべるお知らせは13こ\n\nしめきりの前に見返せるよう、保存しておくと安心かも。\n\nWolly街ナビで、けさのカードの「お知らせ」をタップしてね。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Monちゃん"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/monchan/2026-12-09_1.jpg"
+   ],
+   "use": [
+    "Instagram（フィード）",
+    "Facebook",
+    "Threads",
+    "公式LINE のメッセージ（画像）"
+   ]
+  },
+  {
+   "id": "monchan-2026-12-09-2",
+   "type": "monchan",
+   "area": "さいたま市",
+   "category": "Monちゃん",
+   "date": "2026-12-09",
+   "title": "家の近くで探すで近い順にわかるよ",
+   "caption": "さいたま市のママへ\n引っこし先の耳鼻科、どこにあるの？Wolly街ナビの「家の近くで探す」なら、登録した町の近くから近い順にさがせるよ🐾\n\n✓ 小児科・歯医者・耳鼻科・眼科など\n✓ 薬局や公園も近い順で見られる\n✓ 保育園などはあずかりマップで\n\n急に必要になったときのために、保存しておくと安心かも。\n\nWolly街ナビで「家の近くで探す」をタップしてね。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Monちゃん"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/monchan/2026-12-09_2.jpg"
+   ],
+   "use": [
+    "Instagram（フィード）",
+    "Facebook",
+    "Threads",
+    "公式LINE のメッセージ（画像）"
+   ]
+  },
+  {
+   "id": "monchan-2026-12-09-3",
+   "type": "monchan",
+   "area": "富士見エリア",
+   "category": "Monちゃん",
+   "date": "2026-12-09",
+   "title": "病児・病後児保育は5か所あるよ",
+   "caption": "富士見エリアのママへ\n熱が出た日、あずけられるところあるかな？Wolly街ナビの「健診・病院」に、病児・病後児保育がのっているよ🐾\n\n✓ 熱が出ても預けられる所が5か所\n✓ 夜・休日は小児科の急患電話も\n✓ 「健診・病院」にまとまってるよ\n\nいざというときに見返せるよう、保存しておくと安心かも。\n\nWolly街ナビで「健診・病院」をタップしてね。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Monちゃん"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/monchan/2026-12-09_3.jpg"
+   ],
+   "use": [
+    "Instagram（フィード）",
+    "Facebook",
+    "Threads",
+    "公式LINE のメッセージ（画像）"
    ]
   },
   {
