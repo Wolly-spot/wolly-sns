@@ -1,8 +1,70 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-09T10:35:35",
+ "updated": "2026-12-09T21:30:00",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "saitama-e-minamiyono-first-sign",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-09 21:30",
+   "title": "赤ちゃんとママのファーストサイン（12/19）無料",
+   "caption": "赤ちゃんとママのファーストサイン（12/19）無料\n\n南与野の保育園で、おすわり期・あんよ期の親子向け。各回5組、〆12/14。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：こくちーずプロ）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261209_saitama_e-minamiyono-first-sign.jpg"
+   ],
+   "file": "media/posts/20261209_saitama_e-minamiyono-first-sign.jpg",
+   "source": {
+    "name": "こくちーずプロ",
+    "url": "https://www.kokuchpro.com/event/56550c38ebce0103c5900f059455330d"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-hatogaya-oyako-ongakukai",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-09 21:30",
+   "title": "鳩ケ谷で親子のクリスマス音楽会（12/19）",
+   "caption": "鳩ケ谷で親子のクリスマス音楽会（12/19）\n\n0歳から楽しめる参加型コンサート。小学生以下は無料、要申込み。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：こくちーずプロ）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261209_saitama_e-hatogaya-oyako-ongakukai.jpg"
+   ],
+   "file": "media/posts/20261209_saitama_e-hatogaya-oyako-ongakukai.jpg",
+   "source": {
+    "name": "こくちーずプロ",
+    "url": "https://www.kokuchpro.com/event/2ab1838c3a31f9c193a0315670d00cb8"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "fujimi-e-fujimi-lecture-concert",
    "type": "post",
