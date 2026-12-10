@@ -1,8 +1,165 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-10T10:26:36",
+ "updated": "2026-12-10T21:30:00",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "fujimi-s-lalaport-lindt-popup",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "お店情報",
+   "date": "2026-12-10 21:30",
+   "title": "ららぽーと富士見にリンツのPOP UP（〜12/25）",
+   "caption": "ららぽーと富士見にリンツのPOP UP（〜12/25）\n\n1F無印良品の前だよ。好きな味を選べる量り売りもあるよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：ららぽーと富士見）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261210_fujimi_s-lalaport-lindt-popup.jpg"
+   ],
+   "file": "media/posts/20261210_fujimi_s-lalaport-lindt-popup.jpg",
+   "source": {
+    "name": "ららぽーと富士見",
+    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3714872.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-e-lalaport-haniwa-zoo",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-10 21:30",
+   "title": "本物のはにわ動物園（12/18〜20）",
+   "caption": "本物のはにわ動物園（12/18〜20）\n\n県内で見つかった動物のはにわが見られるよ。フォトスポットとスタンプもあるよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：ららぽーと富士見）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261210_fujimi_e-lalaport-haniwa-zoo.jpg"
+   ],
+   "file": "media/posts/20261210_fujimi_e-lalaport-haniwa-zoo.jpg",
+   "source": {
+    "name": "ららぽーと富士見",
+    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3715560.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-n-uetake-okazari",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "ニュース",
+   "date": "2026-12-10 21:30",
+   "title": "お正月のお飾りを作る教室（12/15）",
+   "caption": "お正月のお飾りを作る教室（12/15）\n\n北区・植竹公民館で、お正月用のお飾りづくり。10時から\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：さいたま市 植竹公民館）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261210_saitama_n-uetake-okazari.jpg"
+   ],
+   "file": "media/posts/20261210_saitama_n-uetake-okazari.jpg",
+   "source": {
+    "name": "さいたま市 植竹公民館",
+    "url": "https://www.city.saitama.lg.jp/kita/001/001/005/004/p134764.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-n-uetake-kakizome",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "ニュース",
+   "date": "2026-12-10 21:30",
+   "title": "植竹公民館で冬休みの書初め教室（12/25）",
+   "caption": "植竹公民館で冬休みの書初め教室（12/25）\n\n北区の公民館で子ども向けの書初め。くわしくは公民館だよりで\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：さいたま市 植竹公民館）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261210_saitama_n-uetake-kakizome.jpg"
+   ],
+   "file": "media/posts/20261210_saitama_n-uetake-kakizome.jpg",
+   "source": {
+    "name": "さいたま市 植竹公民館",
+    "url": "https://www.city.saitama.lg.jp/kita/001/001/005/004/p134764.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-amanuma-winter-fes",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-10 21:30",
+   "title": "天沼児童センターの冬のお楽しみ会（12/21）",
+   "caption": "天沼児童センターの冬のお楽しみ会（12/21）\n\n小学生向けのゲームやビンゴ大会。先着40人、電話か窓口で〆12/18\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：さいたま市 大宮区 区報）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261210_saitama_e-amanuma-winter-fes.jpg"
+   ],
+   "file": "media/posts/20261210_saitama_e-amanuma-winter-fes.jpg",
+   "source": {
+    "name": "さいたま市 大宮区 区報",
+    "url": "https://www.city.saitama.lg.jp/omiya/001/002/005/2026/p135287_d/fil/omiya202612-3.pdf"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "video-aaaf0d2f",
    "type": "video",
