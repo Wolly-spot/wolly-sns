@@ -1,8 +1,70 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-12T10:27:21",
+ "updated": "2026-12-12T21:47:23",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "saitama-s-sogo-omiya-tingatinga",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "お店情報",
+   "date": "2026-12-12 21:47",
+   "title": "そごう大宮でティンガティンガ原画展（〜12/24）",
+   "caption": "そごう大宮でティンガティンガ原画展（〜12/24）\n\nアフリカのカラフルな動物の絵が見られるよ。入場無料。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：いこーよ）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261212_saitama_s-sogo-omiya-tingatinga.jpg"
+   ],
+   "file": "media/posts/20261212_saitama_s-sogo-omiya-tingatinga.jpg",
+   "source": {
+    "name": "いこーよ",
+    "url": "https://iko-yo.net/events/614866"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-koshigaya-mochitsuki-hanabi",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-12 21:47",
+   "title": "越谷で餅つき大会と花火（12/13）無料",
+   "caption": "越谷で餅つき大会と花火（12/13）無料\n\nお昼から餅つき、夜は花火も。入場無料で親子で行けるよ。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：いこーよ）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261212_saitama_e-koshigaya-mochitsuki-hanabi.jpg"
+   ],
+   "file": "media/posts/20261212_saitama_e-koshigaya-mochitsuki-hanabi.jpg",
+   "source": {
+    "name": "いこーよ",
+    "url": "https://iko-yo.net/events/618458"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "fujimi-s-lalaport-21shops-close",
    "type": "post",
