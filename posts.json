@@ -1,8 +1,165 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-13T11:06:12",
+ "updated": "2026-12-13T21:30:00",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "fujimi-n-fujimi-kodomofes-boshu",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "ニュース",
+   "date": "2026-12-13 21:30",
+   "title": "子どもフェスティバルの出演・出店募集 〆12/25",
+   "caption": "子どもフェスティバルの出演・出店募集 〆12/25\n\n4/18の子どもフェスティバルのステージや縁日の参加を募集中だよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：富士見市）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261213_fujimi_n-fujimi-kodomofes-boshu.jpg"
+   ],
+   "file": "media/posts/20261213_fujimi_n-fujimi-kodomofes-boshu.jpg",
+   "source": {
+    "name": "富士見市",
+    "url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/matsuri/2018-1214-1017-70.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-e-lalaport-paypay-1231",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-13 21:30",
+   "title": "ららぽーと富士見でPayPayクーポン（〜1/31）",
+   "caption": "ららぽーと富士見でPayPayクーポン（〜1/31）\n\nPayPayで払うとポイントが戻るクーポンがあるよ。使う前に条件を見てね。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：ららぽーと富士見）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261213_fujimi_e-lalaport-paypay-1231.jpg"
+   ],
+   "file": "media/posts/20261213_fujimi_e-lalaport-paypay-1231.jpg",
+   "source": {
+    "name": "ららぽーと富士見",
+    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3663140.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-n-kosodate-kyokuin-r9",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "ニュース",
+   "date": "2026-12-13 21:30",
+   "title": "子育て情報局員を募集中（〆1/26）",
+   "caption": "子育て情報局員を募集中（〆1/26）\n\nママ・パパ目線で取材して子育てWEBで発信するよ。5人くらい。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：さいたま市）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261213_saitama_n-kosodate-kyokuin-r9.jpg"
+   ],
+   "file": "media/posts/20261213_saitama_n-kosodate-kyokuin-r9.jpg",
+   "source": {
+    "name": "さいたま市",
+    "url": "https://www.city.saitama.lg.jp/006/001/003/p006151.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-cocoon-illumination-2026",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-13 21:30",
+   "title": "コクーンシティのイルミネーション（〜2/14）",
+   "caption": "コクーンシティのイルミネーション（〜2/14）\n\n東口のデッキが夕方から光るよ。見るのは無料。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：いこーよ）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261213_saitama_e-cocoon-illumination-2026.jpg"
+   ],
+   "file": "media/posts/20261213_saitama_e-cocoon-illumination-2026.jpg",
+   "source": {
+    "name": "いこーよ",
+    "url": "https://report.iko-yo.net/articles/36042"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-laketown-xmas-market-2026",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-13 21:30",
+   "title": "レイクタウンのクリスマスマーケット（〜12/25）",
+   "caption": "レイクタウンのクリスマスマーケット（〜12/25）\n\n大きなツリーと小屋が並ぶよ。ドイツ風のごはんも楽しめるね。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：共同通信PRワイヤー）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261213_saitama_e-laketown-xmas-market-2026.jpg"
+   ],
+   "file": "media/posts/20261213_saitama_e-laketown-xmas-market-2026.jpg",
+   "source": {
+    "name": "共同通信PRワイヤー",
+    "url": "https://kyodonewsprwire.jp/release/202611250931"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "fujimi-s-aeon-saimatsu-kanshaday",
    "type": "post",
