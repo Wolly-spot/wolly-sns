@@ -1,8 +1,134 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-16T10:32:01",
+ "updated": "2026-12-16T21:30:00",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "fujimi-n-fujimino-madoguchi",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "ニュース",
+   "date": "2026-12-16 21:30",
+   "title": "ふじみ野市役所の窓口時間が短くなるよ",
+   "caption": "ふじみ野市役所の窓口時間が短くなるよ\n\n2/1から受付は9時〜16時30分。こども家庭センターも同じだよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：ふじみ野市）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261216_fujimi_n-fujimino-madoguchi.jpg"
+   ],
+   "file": "media/posts/20261216_fujimi_n-fujimino-madoguchi.jpg",
+   "source": {
+    "name": "ふじみ野市",
+    "url": "https://www.city.fujimino.saitama.jp/soshikiichiran/keieisenryakushitsu/gyouseikaikaku/17812.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-e-sakuratown-telemarket-1219",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-16 21:30",
+   "title": "サクラタウンで冬のマーケット（12/19・20）無料",
+   "caption": "サクラタウンで冬のマーケット（12/19・20）無料\n\nキッチンカーや合唱・ゴスペルのステージもあるよ。夜はライトアップも見てね。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：KADOKAWA）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261216_fujimi_e-sakuratown-telemarket-1219.jpg"
+   ],
+   "file": "media/posts/20261216_fujimi_e-sakuratown-telemarket-1219.jpg",
+   "source": {
+    "name": "KADOKAWA",
+    "url": "https://group.kadokawa.co.jp/information/promotional_topics/article-16193.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-kadomachi-kodomo-ws-2026",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-16 21:30",
+   "title": "大宮門街で子どもワークショップ（12/26・27）無料",
+   "caption": "大宮門街で子どもワークショップ（12/26・27）無料\n\nアクセサリー作りやホイップデコなど。冬休みの親子おでかけに。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：さいたマガジン）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261216_saitama_e-kadomachi-kodomo-ws-2026.jpg"
+   ],
+   "file": "media/posts/20261216_saitama_e-kadomachi-kodomo-ws-2026.jpg",
+   "source": {
+    "name": "さいたマガジン",
+    "url": "https://www.saitama-e.com/omiya-kadomachi-kodomo-workshop-fes/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-skipcity-anpanman-2026",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-16 21:30",
+   "title": "SKIPシティでアンパンマン映画会（12/19）",
+   "caption": "SKIPシティでアンパンマン映画会（12/19）\n\n明るめの会場で62分。映画館デビューにぴったり。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：さいたマガジン）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261216_saitama_e-skipcity-anpanman-2026.jpg"
+   ],
+   "file": "media/posts/20261216_saitama_e-skipcity-anpanman-2026.jpg",
+   "source": {
+    "name": "さいたマガジン",
+    "url": "https://www.saitama-e.com/skipcity-anpanman/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "video-be431d89",
    "type": "video",
