@@ -1,8 +1,496 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-17T21:30:02",
+ "updated": "2026-12-18T00:19:41",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "video-86f65fac",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-18",
+   "title": "0 まとめ",
+   "caption": "まだ、子育てのこと調べてるんですか？Wolly街ナビなら、妊娠から高校入学までの申請も、予防接種も、いろいろな申込みの締め切りも、LINEで届きます。洗濯物が乾くかがわかる天気予報まで。子育てにしぼった情報ページです。調べる子育てから、届く子育てへ。\n\n調べる子育てから、届く子育てへ。\nLINEで友だち追加 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_0_%E3%81%BE%E3%81%A8%E3%82%81.mp4",
+   "file": "media/videos/富士見エリア_届く子育て_0_まとめ.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_0_%E3%81%BE%E3%81%A8%E3%82%81.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_0_%E3%81%BE%E3%81%A8%E3%82%81_still.jpg",
+   "reel_cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_0_%E3%81%BE%E3%81%A8%E3%82%81_reelcover.jpg",
+   "priority": true,
+   "size": "1080x1920",
+   "seconds": 24.5,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "「届く子育て」シリーズ（12/17〜）。優先して投稿。1コマめがキャッチ（リールの表紙）。"
+  },
+  {
+   "id": "video-d0197c7c",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-18",
+   "title": "1 申請と締め切り",
+   "caption": "保育園の申込み、手当の申請、いろいろな締め切り…ぜんぶ自分で調べてない？Wolly街ナビは、妊娠から高校入学まで、お子さんの時期に合わせてLINEでお知らせするよ。\n\n調べる子育てから、届く子育てへ。\nLINEで友だち追加 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_1_%E7%94%B3%E8%AB%8B%E3%81%A8%E7%B7%A0%E3%82%81%E5%88%87%E3%82%8A.mp4",
+   "file": "media/videos/富士見エリア_届く子育て_1_申請と締め切り.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_1_%E7%94%B3%E8%AB%8B%E3%81%A8%E7%B7%A0%E3%82%81%E5%88%87%E3%82%8A.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_1_%E7%94%B3%E8%AB%8B%E3%81%A8%E7%B7%A0%E3%82%81%E5%88%87%E3%82%8A_still.jpg",
+   "reel_cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_1_%E7%94%B3%E8%AB%8B%E3%81%A8%E7%B7%A0%E3%82%81%E5%88%87%E3%82%8A_reelcover.jpg",
+   "priority": true,
+   "size": "1080x1920",
+   "seconds": 17.1,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "「届く子育て」シリーズ（12/17〜）。優先して投稿。1コマめがキャッチ（リールの表紙）。"
+  },
+  {
+   "id": "video-f5423937",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-18",
+   "title": "2 予防接種",
+   "caption": "次の予防接種っていつだっけ？Wolly街ナビにお子さんの生まれた年月を入れておくと、時期が近づいたらLINEでお知らせするよ。\n\n調べる子育てから、届く子育てへ。\nLINEで友だち追加 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_2_%E4%BA%88%E9%98%B2%E6%8E%A5%E7%A8%AE.mp4",
+   "file": "media/videos/富士見エリア_届く子育て_2_予防接種.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_2_%E4%BA%88%E9%98%B2%E6%8E%A5%E7%A8%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_2_%E4%BA%88%E9%98%B2%E6%8E%A5%E7%A8%AE_still.jpg",
+   "reel_cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_2_%E4%BA%88%E9%98%B2%E6%8E%A5%E7%A8%AE_reelcover.jpg",
+   "priority": true,
+   "size": "1080x1920",
+   "seconds": 17.1,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "「届く子育て」シリーズ（12/17〜）。優先して投稿。1コマめがキャッチ（リールの表紙）。"
+  },
+  {
+   "id": "video-0874477c",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-18",
+   "title": "3 洗濯物の天気",
+   "caption": "きょう洗濯物、外に干しても大丈夫かな？Wolly街ナビの天気は、洗濯物が乾くかどうかをひと言で教えてくれるよ。\n\n調べる子育てから、届く子育てへ。\nLINEで友だち追加 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_3_%E6%B4%97%E6%BF%AF%E7%89%A9%E3%81%AE%E5%A4%A9%E6%B0%97.mp4",
+   "file": "media/videos/富士見エリア_届く子育て_3_洗濯物の天気.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_3_%E6%B4%97%E6%BF%AF%E7%89%A9%E3%81%AE%E5%A4%A9%E6%B0%97.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_3_%E6%B4%97%E6%BF%AF%E7%89%A9%E3%81%AE%E5%A4%A9%E6%B0%97_still.jpg",
+   "reel_cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_3_%E6%B4%97%E6%BF%AF%E7%89%A9%E3%81%AE%E5%A4%A9%E6%B0%97_reelcover.jpg",
+   "priority": true,
+   "size": "1080x1920",
+   "seconds": 14.7,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "「届く子育て」シリーズ（12/17〜）。優先して投稿。1コマめがキャッチ（リールの表紙）。"
+  },
+  {
+   "id": "video-796f8a19",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-18",
+   "title": "4 イベント",
+   "caption": "週末どこ行こう？って毎回さがしてない？Wolly街ナビには、子どもと行ける地域のイベントが毎日あつまるよ。\n\n調べる子育てから、届く子育てへ。\nLINEで友だち追加 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_4_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88.mp4",
+   "file": "media/videos/富士見エリア_届く子育て_4_イベント.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_4_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_4_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_still.jpg",
+   "reel_cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_4_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_reelcover.jpg",
+   "priority": true,
+   "size": "1080x1920",
+   "seconds": 14.7,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "「届く子育て」シリーズ（12/17〜）。優先して投稿。1コマめがキャッチ（リールの表紙）。"
+  },
+  {
+   "id": "video-ab51b466",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-18",
+   "title": "5 習い事",
+   "caption": "うちの子に合う習い事、どうやってさがす？Wolly街ナビなら、地域の習い事を年齢や種類から親子でいっしょにさがせるよ。\n\n調べる子育てから、届く子育てへ。\nLINEで友だち追加 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_5_%E7%BF%92%E3%81%84%E4%BA%8B.mp4",
+   "file": "media/videos/富士見エリア_届く子育て_5_習い事.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_5_%E7%BF%92%E3%81%84%E4%BA%8B.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_5_%E7%BF%92%E3%81%84%E4%BA%8B_still.jpg",
+   "reel_cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_5_%E7%BF%92%E3%81%84%E4%BA%8B_reelcover.jpg",
+   "priority": true,
+   "size": "1080x1920",
+   "seconds": 14.7,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "「届く子育て」シリーズ（12/17〜）。優先して投稿。1コマめがキャッチ（リールの表紙）。"
+  },
+  {
+   "id": "video-152dcb4d",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-18",
+   "title": "6 ゴミの日",
+   "caption": "あしたって何ゴミの日だっけ？Wolly街ナビなら、住んでいる地区をえらぶだけで、ゴミの日がすぐわかるよ。\n\n調べる子育てから、届く子育てへ。\nLINEで友だち追加 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_6_%E3%82%B4%E3%83%9F%E3%81%AE%E6%97%A5.mp4",
+   "file": "media/videos/富士見エリア_届く子育て_6_ゴミの日.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_6_%E3%82%B4%E3%83%9F%E3%81%AE%E6%97%A5.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_6_%E3%82%B4%E3%83%9F%E3%81%AE%E6%97%A5_still.jpg",
+   "reel_cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_6_%E3%82%B4%E3%83%9F%E3%81%AE%E6%97%A5_reelcover.jpg",
+   "priority": true,
+   "size": "1080x1920",
+   "seconds": 17.1,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "「届く子育て」シリーズ（12/17〜）。優先して投稿。1コマめがキャッチ（リールの表紙）。"
+  },
+  {
+   "id": "video-52b2bd11",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-18",
+   "title": "7 制度をやさしく",
+   "caption": "手当や助成金、むずかしくて後回しにしてない？Wolly街ナビは、もらえるお金を時期ごとにやさしくまとめて、申請の時期にはお知らせもするよ。\n\n調べる子育てから、届く子育てへ。\nLINEで友だち追加 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_7_%E5%88%B6%E5%BA%A6%E3%82%92%E3%82%84%E3%81%95%E3%81%97%E3%81%8F.mp4",
+   "file": "media/videos/富士見エリア_届く子育て_7_制度をやさしく.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_7_%E5%88%B6%E5%BA%A6%E3%82%92%E3%82%84%E3%81%95%E3%81%97%E3%81%8F.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_7_%E5%88%B6%E5%BA%A6%E3%82%92%E3%82%84%E3%81%95%E3%81%97%E3%81%8F_still.jpg",
+   "reel_cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_7_%E5%88%B6%E5%BA%A6%E3%82%92%E3%82%84%E3%81%95%E3%81%97%E3%81%8F_reelcover.jpg",
+   "priority": true,
+   "size": "1080x1920",
+   "seconds": 17.1,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "「届く子育て」シリーズ（12/17〜）。優先して投稿。1コマめがキャッチ（リールの表紙）。"
+  },
+  {
+   "id": "video-aef89933",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-18",
+   "title": "1 申請と締め切り",
+   "caption": "保育園の申込み、手当の申請、いろいろな締め切り…ぜんぶ自分で調べてない？Wolly街ナビは、妊娠から高校入学まで、お子さんの時期に合わせてLINEでお知らせするよ。\n\n調べる子育てから、届く子育てへ。\nLINEで友だち追加 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_1_%E7%94%B3%E8%AB%8B%E3%81%A8%E7%B7%A0%E3%82%81%E5%88%87%E3%82%8A.mp4",
+   "file": "media/videos/さいたま市_届く子育て_1_申請と締め切り.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_1_%E7%94%B3%E8%AB%8B%E3%81%A8%E7%B7%A0%E3%82%81%E5%88%87%E3%82%8A.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_1_%E7%94%B3%E8%AB%8B%E3%81%A8%E7%B7%A0%E3%82%81%E5%88%87%E3%82%8A_still.jpg",
+   "reel_cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_1_%E7%94%B3%E8%AB%8B%E3%81%A8%E7%B7%A0%E3%82%81%E5%88%87%E3%82%8A_reelcover.jpg",
+   "priority": true,
+   "size": "1080x1920",
+   "seconds": 17.1,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "「届く子育て」シリーズ（12/17〜）。優先して投稿。1コマめがキャッチ（リールの表紙）。"
+  },
+  {
+   "id": "video-482feec9",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-18",
+   "title": "2 予防接種",
+   "caption": "次の予防接種っていつだっけ？Wolly街ナビにお子さんの生まれた年月を入れておくと、時期が近づいたらLINEでお知らせするよ。\n\n調べる子育てから、届く子育てへ。\nLINEで友だち追加 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_2_%E4%BA%88%E9%98%B2%E6%8E%A5%E7%A8%AE.mp4",
+   "file": "media/videos/さいたま市_届く子育て_2_予防接種.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_2_%E4%BA%88%E9%98%B2%E6%8E%A5%E7%A8%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_2_%E4%BA%88%E9%98%B2%E6%8E%A5%E7%A8%AE_still.jpg",
+   "reel_cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_2_%E4%BA%88%E9%98%B2%E6%8E%A5%E7%A8%AE_reelcover.jpg",
+   "priority": true,
+   "size": "1080x1920",
+   "seconds": 17.1,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "「届く子育て」シリーズ（12/17〜）。優先して投稿。1コマめがキャッチ（リールの表紙）。"
+  },
+  {
+   "id": "video-43dece16",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-18",
+   "title": "3 洗濯物の天気",
+   "caption": "きょう洗濯物、外に干しても大丈夫かな？Wolly街ナビの天気は、洗濯物が乾くかどうかをひと言で教えてくれるよ。\n\n調べる子育てから、届く子育てへ。\nLINEで友だち追加 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_3_%E6%B4%97%E6%BF%AF%E7%89%A9%E3%81%AE%E5%A4%A9%E6%B0%97.mp4",
+   "file": "media/videos/さいたま市_届く子育て_3_洗濯物の天気.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_3_%E6%B4%97%E6%BF%AF%E7%89%A9%E3%81%AE%E5%A4%A9%E6%B0%97.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_3_%E6%B4%97%E6%BF%AF%E7%89%A9%E3%81%AE%E5%A4%A9%E6%B0%97_still.jpg",
+   "reel_cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_3_%E6%B4%97%E6%BF%AF%E7%89%A9%E3%81%AE%E5%A4%A9%E6%B0%97_reelcover.jpg",
+   "priority": true,
+   "size": "1080x1920",
+   "seconds": 14.7,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "「届く子育て」シリーズ（12/17〜）。優先して投稿。1コマめがキャッチ（リールの表紙）。"
+  },
+  {
+   "id": "video-f66208ab",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-18",
+   "title": "4 イベント",
+   "caption": "週末どこ行こう？って毎回さがしてない？Wolly街ナビには、子どもと行ける地域のイベントが毎日あつまるよ。\n\n調べる子育てから、届く子育てへ。\nLINEで友だち追加 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_4_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88.mp4",
+   "file": "media/videos/さいたま市_届く子育て_4_イベント.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_4_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_4_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_still.jpg",
+   "reel_cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_4_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_reelcover.jpg",
+   "priority": true,
+   "size": "1080x1920",
+   "seconds": 14.7,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "「届く子育て」シリーズ（12/17〜）。優先して投稿。1コマめがキャッチ（リールの表紙）。"
+  },
+  {
+   "id": "video-90d6916e",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-18",
+   "title": "5 習い事",
+   "caption": "うちの子に合う習い事、どうやってさがす？Wolly街ナビなら、地域の習い事を年齢や種類から親子でいっしょにさがせるよ。\n\n調べる子育てから、届く子育てへ。\nLINEで友だち追加 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_5_%E7%BF%92%E3%81%84%E4%BA%8B.mp4",
+   "file": "media/videos/さいたま市_届く子育て_5_習い事.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_5_%E7%BF%92%E3%81%84%E4%BA%8B.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_5_%E7%BF%92%E3%81%84%E4%BA%8B_still.jpg",
+   "reel_cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_5_%E7%BF%92%E3%81%84%E4%BA%8B_reelcover.jpg",
+   "priority": true,
+   "size": "1080x1920",
+   "seconds": 17.1,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "「届く子育て」シリーズ（12/17〜）。優先して投稿。1コマめがキャッチ（リールの表紙）。"
+  },
+  {
+   "id": "video-f031fe5e",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-18",
+   "title": "6 ゴミの日",
+   "caption": "あしたって何ゴミの日だっけ？Wolly街ナビなら、住んでいる地区をえらぶだけで、ゴミの日がすぐわかるよ。\n\n調べる子育てから、届く子育てへ。\nLINEで友だち追加 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_6_%E3%82%B4%E3%83%9F%E3%81%AE%E6%97%A5.mp4",
+   "file": "media/videos/さいたま市_届く子育て_6_ゴミの日.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_6_%E3%82%B4%E3%83%9F%E3%81%AE%E6%97%A5.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_6_%E3%82%B4%E3%83%9F%E3%81%AE%E6%97%A5_still.jpg",
+   "reel_cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_6_%E3%82%B4%E3%83%9F%E3%81%AE%E6%97%A5_reelcover.jpg",
+   "priority": true,
+   "size": "1080x1920",
+   "seconds": 17.1,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "「届く子育て」シリーズ（12/17〜）。優先して投稿。1コマめがキャッチ（リールの表紙）。"
+  },
+  {
+   "id": "video-60dd8461",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-18",
+   "title": "7 制度をやさしく",
+   "caption": "手当や助成金、むずかしくて後回しにしてない？Wolly街ナビは、もらえるお金を時期ごとにやさしくまとめて、申請の時期にはお知らせもするよ。\n\n調べる子育てから、届く子育てへ。\nLINEで友だち追加 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_7_%E5%88%B6%E5%BA%A6%E3%82%92%E3%82%84%E3%81%95%E3%81%97%E3%81%8F.mp4",
+   "file": "media/videos/さいたま市_届く子育て_7_制度をやさしく.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_7_%E5%88%B6%E5%BA%A6%E3%82%92%E3%82%84%E3%81%95%E3%81%97%E3%81%8F.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_7_%E5%88%B6%E5%BA%A6%E3%82%92%E3%82%84%E3%81%95%E3%81%97%E3%81%8F_still.jpg",
+   "reel_cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_7_%E5%88%B6%E5%BA%A6%E3%82%92%E3%82%84%E3%81%95%E3%81%97%E3%81%8F_reelcover.jpg",
+   "priority": true,
+   "size": "1080x1920",
+   "seconds": 17.1,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "「届く子育て」シリーズ（12/17〜）。優先して投稿。1コマめがキャッチ（リールの表紙）。"
+  },
   {
    "id": "fujimi-s-yaoko-lalaport-maguro-1219",
    "type": "post",
@@ -180,6 +668,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-17_レジャー_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-17_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-17_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -211,6 +701,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-17_保育園幼稚園_5周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-17_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_5%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-17_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_5%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -242,6 +734,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-17_妊娠出産子育て_5周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-17_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_5%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-17_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_5%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -272,6 +766,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-17_レジャー_5周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-17_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_5%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-17_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_5%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -302,6 +798,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-17_保育園幼稚園_6周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-17_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_6%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-17_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_6%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -332,6 +830,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-17_妊娠出産子育て_6周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-17_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_6%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-17_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_6%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -342,6 +842,38 @@
     "公式LINE のメッセージ（動画）"
    ],
    "memo": "動画相談：問いかけはママの本音から（考えはじめたときの手助け） / チラシ：数字は大きく、街ナビにあるものだけ（3万円・6回まで） / 動画相談：子育てにネガティブな言葉を使わない（手助け・相談でまとめる）"
+  },
+  {
+   "id": "video-cf07e304",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-17",
+   "title": "0 まとめ",
+   "caption": "まだ、子育てのこと調べてるんですか？Wolly街ナビなら、妊娠から高校入学までの申請も、予防接種も、いろいろな申込みの締め切りも、LINEで届きます。洗濯物が乾くかがわかる天気予報まで。子育てにしぼった情報ページです。調べる子育てから、届く子育てへ。\n\n調べる子育てから、届く子育てへ。\nLINEで友だち追加 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_0_%E3%81%BE%E3%81%A8%E3%82%81.mp4",
+   "file": "media/videos/さいたま市_届く子育て_0_まとめ.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_0_%E3%81%BE%E3%81%A8%E3%82%81.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_0_%E3%81%BE%E3%81%A8%E3%82%81_still.jpg",
+   "reel_cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_0_%E3%81%BE%E3%81%A8%E3%82%81_reelcover.jpg",
+   "priority": true,
+   "size": "1080x1920",
+   "seconds": 24.5,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "「届く子育て」シリーズ（12/17〜）。優先して投稿。1コマめがキャッチ（リールの表紙）。"
   },
   {
    "id": "monchan-2026-12-17-1",
@@ -566,6 +1098,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-16_住まい_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-16_%E4%BD%8F%E3%81%BE%E3%81%84_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-16_%E4%BD%8F%E3%81%BE%E3%81%84_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -597,6 +1131,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-16_買い物_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-16_%E8%B2%B7%E3%81%84%E7%89%A9_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-16_%E8%B2%B7%E3%81%84%E7%89%A9_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -628,6 +1164,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-16_防災_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-16_%E9%98%B2%E7%81%BD_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-16_%E9%98%B2%E7%81%BD_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -658,6 +1196,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-16_住まい_5周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-16_%E4%BD%8F%E3%81%BE%E3%81%84_5%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-16_%E4%BD%8F%E3%81%BE%E3%81%84_5%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -688,6 +1228,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-16_買い物_5周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-16_%E8%B2%B7%E3%81%84%E7%89%A9_5%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-16_%E8%B2%B7%E3%81%84%E7%89%A9_5%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -718,6 +1260,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-16_防災_5周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-16_%E9%98%B2%E7%81%BD_5%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-16_%E9%98%B2%E7%81%BD_5%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -856,6 +1400,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-15_イベント_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-15_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-15_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -887,6 +1433,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-15_支援_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-15_%E6%94%AF%E6%8F%B4_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-15_%E6%94%AF%E6%8F%B4_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -918,6 +1466,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-15_病院_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-15_%E7%97%85%E9%99%A2_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-15_%E7%97%85%E9%99%A2_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -948,6 +1498,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-15_イベント_5周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-15_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_5%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-15_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_5%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -978,6 +1530,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-15_支援_5周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-15_%E6%94%AF%E6%8F%B4_5%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-15_%E6%94%AF%E6%8F%B4_5%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -1008,6 +1562,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-15_病院_5周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-15_%E7%97%85%E9%99%A2_5%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-15_%E7%97%85%E9%99%A2_5%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -1147,6 +1703,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-14_保育園幼稚園_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-14_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-14_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -1178,6 +1736,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-14_公園_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-14_%E5%85%AC%E5%9C%92_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-14_%E5%85%AC%E5%9C%92_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -1209,6 +1769,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-14_妊娠出産子育て_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-14_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-14_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -1239,6 +1801,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-14_保育園幼稚園_5周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-14_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_5%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-14_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_5%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -1269,6 +1833,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-14_公園_5周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-14_%E5%85%AC%E5%9C%92_5%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-14_%E5%85%AC%E5%9C%92_5%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -1299,6 +1865,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-14_妊娠出産子育て_5周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-14_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_5%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-14_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_5%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -1721,6 +2289,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-13_レジャー_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-13_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-13_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -1752,6 +2322,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-13_住まい_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-13_%E4%BD%8F%E3%81%BE%E3%81%84_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-13_%E4%BD%8F%E3%81%BE%E3%81%84_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -1783,6 +2355,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-13_買い物_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-13_%E8%B2%B7%E3%81%84%E7%89%A9_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-13_%E8%B2%B7%E3%81%84%E7%89%A9_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -1813,6 +2387,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-13_レジャー_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-13_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-13_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -1843,6 +2419,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-13_住まい_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-13_%E4%BD%8F%E3%81%BE%E3%81%84_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-13_%E4%BD%8F%E3%81%BE%E3%81%84_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -1873,6 +2451,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-13_買い物_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-13_%E8%B2%B7%E3%81%84%E7%89%A9_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-13_%E8%B2%B7%E3%81%84%E7%89%A9_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -2232,6 +2812,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-12_イベント_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-12_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-12_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -2263,6 +2845,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-12_病院_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-12_%E7%97%85%E9%99%A2_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-12_%E7%97%85%E9%99%A2_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -2294,6 +2878,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-12_防災_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-12_%E9%98%B2%E7%81%BD_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-12_%E9%98%B2%E7%81%BD_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -2324,6 +2910,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-12_イベント_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-12_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-12_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -2354,6 +2942,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-12_病院_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-12_%E7%97%85%E9%99%A2_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-12_%E7%97%85%E9%99%A2_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -2384,6 +2974,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-12_防災_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-12_%E9%98%B2%E7%81%BD_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-12_%E9%98%B2%E7%81%BD_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -2617,6 +3209,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-11_保育園幼稚園_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-11_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-11_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -2648,6 +3242,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-11_公園_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-11_%E5%85%AC%E5%9C%92_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-11_%E5%85%AC%E5%9C%92_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -2679,6 +3275,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-11_支援_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-11_%E6%94%AF%E6%8F%B4_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-11_%E6%94%AF%E6%8F%B4_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -2709,6 +3307,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-11_保育園幼稚園_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-11_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-11_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -2739,6 +3339,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-11_公園_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-11_%E5%85%AC%E5%9C%92_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-11_%E5%85%AC%E5%9C%92_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -2769,6 +3371,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-11_支援_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-11_%E6%94%AF%E6%8F%B4_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-11_%E6%94%AF%E6%8F%B4_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -3034,6 +3638,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-10_レジャー_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-10_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-10_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -3065,6 +3671,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-10_妊娠出産子育て_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-10_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-10_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -3096,6 +3704,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-10_買い物_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-10_%E8%B2%B7%E3%81%84%E7%89%A9_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-10_%E8%B2%B7%E3%81%84%E7%89%A9_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -3126,6 +3736,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-10_レジャー_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-10_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-10_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -3156,6 +3768,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-10_妊娠出産子育て_4周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-10_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_4%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-10_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_4%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -3186,6 +3800,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-10_買い物_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-10_%E8%B2%B7%E3%81%84%E7%89%A9_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-10_%E8%B2%B7%E3%81%84%E7%89%A9_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -3482,6 +4098,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-09_住まい_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E4%BD%8F%E3%81%BE%E3%81%84_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E4%BD%8F%E3%81%BE%E3%81%84_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -3513,6 +4131,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-09_病院_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E7%97%85%E9%99%A2_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E7%97%85%E9%99%A2_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -3544,6 +4164,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-09_防災_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E9%98%B2%E7%81%BD_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E9%98%B2%E7%81%BD_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -3574,6 +4196,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-09_住まい_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E4%BD%8F%E3%81%BE%E3%81%84_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E4%BD%8F%E3%81%BE%E3%81%84_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -3604,6 +4228,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-09_病院_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E7%97%85%E9%99%A2_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E7%97%85%E9%99%A2_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -3634,6 +4260,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-09_防災_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E9%98%B2%E7%81%BD_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-09_%E9%98%B2%E7%81%BD_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -3899,6 +4527,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-08_イベント_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -3930,6 +4560,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-08_公園_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E5%85%AC%E5%9C%92_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E5%85%AC%E5%9C%92_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -3961,6 +4593,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-08_支援_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E6%94%AF%E6%8F%B4_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E6%94%AF%E6%8F%B4_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -3991,6 +4625,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-08_イベント_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -4021,6 +4657,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-08_公園_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E5%85%AC%E5%9C%92_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E5%85%AC%E5%9C%92_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -4051,6 +4689,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-08_支援_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E6%94%AF%E6%8F%B4_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-08_%E6%94%AF%E6%8F%B4_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -4285,6 +4925,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-07_レジャー_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-07_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-07_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -4316,6 +4958,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-07_保育園幼稚園_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-07_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-07_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -4347,6 +4991,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-07_妊娠出産子育て_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-07_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-07_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -4377,6 +5023,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-07_レジャー_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-07_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-07_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -4407,6 +5055,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-07_保育園幼稚園_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-07_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-07_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -4437,6 +5087,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-07_妊娠出産子育て_3周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-07_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_3%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-07_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_3%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -4638,6 +5290,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-06_住まい_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-06_%E4%BD%8F%E3%81%BE%E3%81%84_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-06_%E4%BD%8F%E3%81%BE%E3%81%84_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -4669,6 +5323,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-06_買い物_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-06_%E8%B2%B7%E3%81%84%E7%89%A9_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-06_%E8%B2%B7%E3%81%84%E7%89%A9_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -4700,6 +5356,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-06_防災_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-06_%E9%98%B2%E7%81%BD_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-06_%E9%98%B2%E7%81%BD_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -4730,6 +5388,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-06_住まい_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-06_%E4%BD%8F%E3%81%BE%E3%81%84_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-06_%E4%BD%8F%E3%81%BE%E3%81%84_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -4760,6 +5420,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-06_買い物_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-06_%E8%B2%B7%E3%81%84%E7%89%A9_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-06_%E8%B2%B7%E3%81%84%E7%89%A9_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -4790,6 +5452,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-06_防災_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-06_%E9%98%B2%E7%81%BD_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-06_%E9%98%B2%E7%81%BD_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -4960,6 +5624,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-05_イベント_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-05_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-05_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -4991,6 +5657,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-05_支援_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-05_%E6%94%AF%E6%8F%B4_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-05_%E6%94%AF%E6%8F%B4_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -5022,6 +5690,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-05_病院_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-05_%E7%97%85%E9%99%A2_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-05_%E7%97%85%E9%99%A2_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -5053,6 +5723,8 @@
    "file": "media/videos/富士見エリア_おもしろリール_G_公園.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_G_%E5%85%AC%E5%9C%92.jpg",
    "still": null,
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 20.0,
    "use": [
@@ -5084,6 +5756,8 @@
    "file": "media/videos/富士見エリア_おもしろリール_H_ゴミの日.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_H_%E3%82%B4%E3%83%9F%E3%81%AE%E6%97%A5.jpg",
    "still": null,
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 20.0,
    "use": [
@@ -5115,6 +5789,8 @@
    "file": "media/videos/富士見エリア_おもしろリール_I_習い事.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_I_%E7%BF%92%E3%81%84%E4%BA%8B.jpg",
    "still": null,
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 20.0,
    "use": [
@@ -5146,6 +5822,8 @@
    "file": "media/videos/富士見エリア_おもしろリール_J_予防接種.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_J_%E4%BA%88%E9%98%B2%E6%8E%A5%E7%A8%AE.jpg",
    "still": null,
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 20.0,
    "use": [
@@ -5177,6 +5855,8 @@
    "file": "media/videos/富士見エリア_おもしろリール_K_小児科.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_K_%E5%B0%8F%E5%85%90%E7%A7%91.jpg",
    "still": null,
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 20.0,
    "use": [
@@ -5207,6 +5887,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-05_イベント_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-05_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-05_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -5237,6 +5919,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-05_支援_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-05_%E6%94%AF%E6%8F%B4_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-05_%E6%94%AF%E6%8F%B4_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -5267,6 +5951,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-05_病院_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-05_%E7%97%85%E9%99%A2_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-05_%E7%97%85%E9%99%A2_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -5297,6 +5983,8 @@
    "file": "media/videos/さいたま市_おもしろリール_B_ゴミの日.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_B_%E3%82%B4%E3%83%9F%E3%81%AE%E6%97%A5.jpg",
    "still": null,
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 20.0,
    "use": [
@@ -5327,6 +6015,8 @@
    "file": "media/videos/さいたま市_おもしろリール_C_公園.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_C_%E5%85%AC%E5%9C%92.jpg",
    "still": null,
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 20.0,
    "use": [
@@ -5357,6 +6047,8 @@
    "file": "media/videos/さいたま市_おもしろリール_D_習い事.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_D_%E7%BF%92%E3%81%84%E4%BA%8B.jpg",
    "still": null,
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 20.0,
    "use": [
@@ -5387,6 +6079,8 @@
    "file": "media/videos/さいたま市_おもしろリール_E_予防接種.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_E_%E4%BA%88%E9%98%B2%E6%8E%A5%E7%A8%AE.jpg",
    "still": null,
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 20.0,
    "use": [
@@ -5417,6 +6111,8 @@
    "file": "media/videos/さいたま市_おもしろリール_F_近くの小児科.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E3%83%AA%E3%83%BC%E3%83%AB_F_%E8%BF%91%E3%81%8F%E3%81%AE%E5%B0%8F%E5%85%90%E7%A7%91.jpg",
    "still": null,
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 20.0,
    "use": [
@@ -5777,6 +6473,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-04_保育園幼稚園_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-04_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-04_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -5808,6 +6506,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-04_公園_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-04_%E5%85%AC%E5%9C%92_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-04_%E5%85%AC%E5%9C%92_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -5839,6 +6539,8 @@
    "file": "media/videos/富士見エリア_街ナビ説明_2026-12-04_妊娠出産子育て_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-04_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-04_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -5869,6 +6571,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-04_保育園幼稚園_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-04_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-04_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -5899,6 +6603,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-04_公園_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-04_%E5%85%AC%E5%9C%92_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-04_%E5%85%AC%E5%9C%92_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -5929,6 +6635,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-04_妊娠出産子育て_2周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-04_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_2%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-04_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_2%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -5959,6 +6667,8 @@
    "file": "media/videos/さいたま市_べんり紹介_A_お知らせが届く.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%B9%E3%82%93%E3%82%8A%E7%B4%B9%E4%BB%8B_A_%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%8C%E5%B1%8A%E3%81%8F.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%B9%E3%82%93%E3%82%8A%E7%B4%B9%E4%BB%8B_A_%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B%E3%81%8C%E5%B1%8A%E3%81%8F_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 25.6,
    "use": [
@@ -5989,6 +6699,8 @@
    "file": "media/videos/さいたま市_べんり紹介_B_調べものがラク.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%B9%E3%82%93%E3%82%8A%E7%B4%B9%E4%BB%8B_B_%E8%AA%BF%E3%81%B9%E3%82%82%E3%81%AE%E3%81%8C%E3%83%A9%E3%82%AF.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%B9%E3%82%93%E3%82%8A%E7%B4%B9%E4%BB%8B_B_%E8%AA%BF%E3%81%B9%E3%82%82%E3%81%AE%E3%81%8C%E3%83%A9%E3%82%AF_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 25.6,
    "use": [
@@ -6019,6 +6731,8 @@
    "file": "media/videos/さいたま市_べんり紹介_C_習い事さがし.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%B9%E3%82%93%E3%82%8A%E7%B4%B9%E4%BB%8B_C_%E7%BF%92%E3%81%84%E4%BA%8B%E3%81%95%E3%81%8C%E3%81%97.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E3%81%B9%E3%82%93%E3%82%8A%E7%B4%B9%E4%BB%8B_C_%E7%BF%92%E3%81%84%E4%BA%8B%E3%81%95%E3%81%8C%E3%81%97_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 30.2,
    "use": [
@@ -6316,6 +7030,8 @@
    "file": "media/videos/富士見エリア_紹介動画_A_ある朝のママ.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_A_%E3%81%82%E3%82%8B%E6%9C%9D%E3%81%AE%E3%83%9E%E3%83%9E.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_A_%E3%81%82%E3%82%8B%E6%9C%9D%E3%81%AE%E3%83%9E%E3%83%9E_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 25.6,
    "use": [
@@ -6347,6 +7063,8 @@
    "file": "media/videos/富士見エリア_紹介動画_C_地図の旅.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_C_%E5%9C%B0%E5%9B%B3%E3%81%AE%E6%97%85.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_C_%E5%9C%B0%E5%9B%B3%E3%81%AE%E6%97%85_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 25.6,
    "use": [
@@ -6377,6 +7095,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-02_イベント_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -6407,6 +7127,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-02_保育園幼稚園_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -6437,6 +7159,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-02_公園_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E5%85%AC%E5%9C%92_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E5%85%AC%E5%9C%92_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -6467,6 +7191,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-02_妊娠出産子育て_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E5%A6%8A%E5%A8%A0%E5%87%BA%E7%94%A3%E5%AD%90%E8%82%B2%E3%81%A6_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -6497,6 +7223,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-02_支援_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E6%94%AF%E6%8F%B4_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-02_%E6%94%AF%E6%8F%B4_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -6527,6 +7255,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-03_レジャー_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -6557,6 +7287,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-03_住まい_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E4%BD%8F%E3%81%BE%E3%81%84_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E4%BD%8F%E3%81%BE%E3%81%84_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -6587,6 +7319,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-03_病院_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E7%97%85%E9%99%A2_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E7%97%85%E9%99%A2_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -6617,6 +7351,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-03_買い物_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E8%B2%B7%E3%81%84%E7%89%A9_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E8%B2%B7%E3%81%84%E7%89%A9_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 16.5,
    "use": [
@@ -6647,6 +7383,8 @@
    "file": "media/videos/さいたま市_街ナビ説明_2026-12-03_防災_1周目.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E9%98%B2%E7%81%BD_1%E5%91%A8%E7%9B%AE.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-03_%E9%98%B2%E7%81%BD_1%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 19.2,
    "use": [
@@ -6677,6 +7415,8 @@
    "file": "media/videos/さいたま市_紹介動画_A_ある朝のママ.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_A_%E3%81%82%E3%82%8B%E6%9C%9D%E3%81%AE%E3%83%9E%E3%83%9E.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_A_%E3%81%82%E3%82%8B%E6%9C%9D%E3%81%AE%E3%83%9E%E3%83%9E_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 25.6,
    "use": [
@@ -6707,6 +7447,8 @@
    "file": "media/videos/さいたま市_紹介動画_B_質問からはじまる.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_B_%E8%B3%AA%E5%95%8F%E3%81%8B%E3%82%89%E3%81%AF%E3%81%98%E3%81%BE%E3%82%8B.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_B_%E8%B3%AA%E5%95%8F%E3%81%8B%E3%82%89%E3%81%AF%E3%81%98%E3%81%BE%E3%82%8B_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 25.6,
    "use": [
@@ -6737,6 +7479,8 @@
    "file": "media/videos/さいたま市_紹介動画_C_はじめてのママ.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_C_%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%9E%E3%83%9E.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_C_%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AE%E3%83%9E%E3%83%9E_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 25.6,
    "use": [
@@ -6767,6 +7511,8 @@
    "file": "media/videos/さいたま市_紹介動画_D_保活ママ.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_D_%E4%BF%9D%E6%B4%BB%E3%83%9E%E3%83%9E.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_D_%E4%BF%9D%E6%B4%BB%E3%83%9E%E3%83%9E_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 25.6,
    "use": [
@@ -6797,6 +7543,8 @@
    "file": "media/videos/さいたま市_紹介動画_E_週末おでかけ.mp4",
    "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_E_%E9%80%B1%E6%9C%AB%E3%81%8A%E3%81%A7%E3%81%8B%E3%81%91.jpg",
    "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E7%B4%B9%E4%BB%8B%E5%8B%95%E7%94%BB_E_%E9%80%B1%E6%9C%AB%E3%81%8A%E3%81%A7%E3%81%8B%E3%81%91_still.jpg",
+   "reel_cover": null,
+   "priority": false,
    "size": "1080x1920",
    "seconds": 25.6,
    "use": [
