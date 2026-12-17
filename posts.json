@@ -1,8 +1,102 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-16T21:30:00",
+ "updated": "2026-12-17T09:30:00",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "fujimi-e-nanbata-mochi-1220",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-17 09:30",
+   "title": "難波田城公園でつきたてお餅（12/20）",
+   "caption": "難波田城公園でつきたてお餅（12/20）\n\n公園の田んぼのもち米だよ。11時から1パック350円、売り切れたらおしまい。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：富士見市）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261217_fujimi_e-nanbata-mochi-1220.jpg"
+   ],
+   "file": "media/posts/20261217_fujimi_e-nanbata-mochi-1220.jpg",
+   "source": {
+    "name": "富士見市",
+    "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/event/tyokkuraiti.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-n-omiya-3sai-kussetsu",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "ニュース",
+   "date": "2026-12-17 09:30",
+   "title": "大宮区で3歳児の目の検査（1/14）",
+   "caption": "大宮区で3歳児の目の検査（1/14）\n\n屈折検査を大宮区役所で。申込みは12/21から市HPで先着順。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：市報さいたま 大宮区版）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261217_saitama_n-omiya-3sai-kussetsu.jpg"
+   ],
+   "file": "media/posts/20261217_saitama_n-omiya-3sai-kussetsu.jpg",
+   "source": {
+    "name": "市報さいたま 大宮区版",
+    "url": "https://www.city.saitama.lg.jp/omiya/001/002/005/2026/p135287_d/fil/omiya202612-3.pdf"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-higashiomiya-magic-2026",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-17 09:30",
+   "title": "東大宮で冬休みマジック教室（12/27）",
+   "caption": "東大宮で冬休みマジック教室（12/27）\n\n小学生と楽しむ少人数のマジック教室。1,800円・前売りのみ（〆12/26）。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：いこーよ）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261217_saitama_e-higashiomiya-magic-2026.jpg"
+   ],
+   "file": "media/posts/20261217_saitama_e-higashiomiya-magic-2026.jpg",
+   "source": {
+    "name": "いこーよ",
+    "url": "https://iko-yo.net/events/604664"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "fujimi-n-fujimino-madoguchi",
    "type": "post",
