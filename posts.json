@@ -1,8 +1,165 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-18T01:01:08",
+ "updated": "2026-12-18T09:30:00",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "fujimi-n-miyoshi-cfci",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "ニュース",
+   "date": "2026-12-18 09:30",
+   "title": "三芳町がユニセフの「子どもにやさしいまち」に",
+   "caption": "三芳町がユニセフの「子どもにやさしいまち」に\n\n県内で初めて承認されたよ。子どもの声をまちづくりに活かすんだって\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：三芳町）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261218_fujimi_n-miyoshi-cfci.jpg"
+   ],
+   "file": "media/posts/20261218_fujimi_n-miyoshi-cfci.jpg",
+   "source": {
+    "name": "三芳町",
+    "url": "https://www.town.saitama-miyoshi.lg.jp/kosodate/info/2026-miyoshi-CFCI.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-s-lightup-tonarie-seiko",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "お店情報",
+   "date": "2026-12-18 09:30",
+   "title": "トナリエふじみ野などの冬のライトアップ",
+   "caption": "トナリエふじみ野などの冬のライトアップ\n\n通路の電球やトナカイがきれいだよ。教習所は外から見てね\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：号外NET 富士見市・ふじみ野市）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261218_fujimi_s-lightup-tonarie-seiko.jpg"
+   ],
+   "file": "media/posts/20261218_fujimi_s-lightup-tonarie-seiko.jpg",
+   "source": {
+    "name": "号外NET 富士見市・ふじみ野市",
+    "url": "https://fujimi-fujimino.goguynet.jp/2026/12/18/light-up/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-kawagoe-suijo-flea",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-18 09:30",
+   "title": "川越水上公園のビッグフリマ（12/20・27）入場無料",
+   "caption": "川越水上公園のビッグフリマ（12/20・27）入場無料\n\n家族で宝さがし気分。雨の日は中止、駐車場も広いよ。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：いこーよ）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261218_saitama_e-kawagoe-suijo-flea.jpg"
+   ],
+   "file": "media/posts/20261218_saitama_e-kawagoe-suijo-flea.jpg",
+   "source": {
+    "name": "いこーよ",
+    "url": "https://iko-yo.net/events/605792"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-ario-kawaguchi-stamp-quiz",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-18 09:30",
+   "title": "アリオ川口でスタンプラリークイズ（12/19・20）無料",
+   "caption": "アリオ川口でスタンプラリークイズ（12/19・20）無料\n\n4問正解でスタンプが完成、抽選でグッズも。各日先着150名。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：いこーよ）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261218_saitama_e-ario-kawaguchi-stamp-quiz.jpg"
+   ],
+   "file": "media/posts/20261218_saitama_e-ario-kawaguchi-stamp-quiz.jpg",
+   "source": {
+    "name": "いこーよ",
+    "url": "https://iko-yo.net/events/615410"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-kitatoda-papamama-festa",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-18 09:30",
+   "title": "北戸田のイオンでパパママフェスタ（12/19・20）",
+   "caption": "北戸田のイオンでパパママフェスタ（12/19・20）\n\n赤ちゃん連れOKの親子イベント。ハイハイレースは事前申込だよ。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：パパママフェスタ）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261218_saitama_e-kitatoda-papamama-festa.jpg"
+   ],
+   "file": "media/posts/20261218_saitama_e-kitatoda-papamama-festa.jpg",
+   "source": {
+    "name": "パパママフェスタ",
+    "url": "https://papamama-festa.jp/detail-2026-december-19-20/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "video-86f65fac",
    "type": "video",
