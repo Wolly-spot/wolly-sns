@@ -1,8 +1,165 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-18T10:43:52",
+ "updated": "2026-12-18T21:30:01",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "fujimi-s-lalaport-gatefesta-popup",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "お店情報",
+   "date": "2026-12-18 21:30",
+   "title": "ららぽーと富士見にガトーフェスタハラダ（1/5〜）",
+   "caption": "ららぽーと富士見にガトーフェスタハラダ（1/5〜）\n\nラスクで人気のお店が1/11まで期間限定で出るよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：ららぽーと富士見）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261218_fujimi_s-lalaport-gatefesta-popup.jpg"
+   ],
+   "file": "media/posts/20261218_fujimi_s-lalaport-gatefesta-popup.jpg",
+   "source": {
+    "name": "ららぽーと富士見",
+    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3708219.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-e-lalaport-cocacola-1226",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-18 21:30",
+   "title": "名前入りコーラのラベル作り（12/26）",
+   "caption": "名前入りコーラのラベル作り（12/26）\n\nららぽーと富士見で先着200本、予約なしだよ。抽選会もあるよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：ららぽーと富士見）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261218_fujimi_e-lalaport-cocacola-1226.jpg"
+   ],
+   "file": "media/posts/20261218_fujimi_e-lalaport-cocacola-1226.jpg",
+   "source": {
+    "name": "ららぽーと富士見",
+    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3718844.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-kawaguchi-kakekko-1228",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-18 21:30",
+   "title": "冬休みのかけっこ教室（12/28）小学生",
+   "caption": "冬休みのかけっこ教室（12/28）小学生\n\n川口幸町で走り方を習えるよ。各回6人・予約制、〆12/27。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：いこーよ）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261218_saitama_e-kawaguchi-kakekko-1228.jpg"
+   ],
+   "file": "media/posts/20261218_saitama_e-kawaguchi-kakekko-1228.jpg",
+   "source": {
+    "name": "いこーよ",
+    "url": "https://iko-yo.net/events/614322"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-omiya-lib-akachan-1",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-18 21:30",
+   "title": "大宮図書館の赤ちゃんおはなし会 〆12/25",
+   "caption": "大宮図書館の赤ちゃんおはなし会 〆12/25\n\n1月のあかちゃんおはなし会の申込みは12/25の15時まで。無料だよ。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：大宮区報（さいたま市））",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261218_saitama_e-omiya-lib-akachan-1.jpg"
+   ],
+   "file": "media/posts/20261218_saitama_e-omiya-lib-akachan-1.jpg",
+   "source": {
+    "name": "大宮区報（さいたま市）",
+    "url": "https://www.city.saitama.lg.jp/omiya/001/002/005/2026/p135287_d/fil/omiya202612-3.pdf"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-misono-xmas-market-2026",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-18 21:30",
+   "title": "浦和美園のクリスマスマーケット（〜12/25）入場無料",
+   "caption": "浦和美園のクリスマスマーケット（〜12/25）入場無料\n\nイオンモール浦和美園で12時〜20時。冬のごはんや雑貨を親子で楽しめるよ。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：イオンモール浦和美園）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261218_saitama_e-misono-xmas-market-2026.jpg"
+   ],
+   "file": "media/posts/20261218_saitama_e-misono-xmas-market-2026.jpg",
+   "source": {
+    "name": "イオンモール浦和美園",
+    "url": "https://www.aeon.jp/sc/urawamisono/special/2026christmas-market/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "fujimi-n-miyoshi-cfci",
    "type": "post",
