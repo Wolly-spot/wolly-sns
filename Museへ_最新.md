@@ -9,6 +9,22 @@
 
 ---
 
+# いちばん優先：「届く子育て」シリーズ（12/19〜12/26）
+
+**ほかの素材より先に、これを投稿してください。** caption は posts.json の同じ動画の caption をそのまま（#届く子育て も入っています）。エリアはまぜないでください。
+
+- 【さいたま市】**今夜21時のリール**：0_まとめ
+  - 動画：https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_0_%E3%81%BE%E3%81%A8%E3%82%81.mp4
+  - リールの表紙（必ずこれにする）：https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_0_%E3%81%BE%E3%81%A8%E3%82%81_reelcover.jpg
+- 【富士見エリア】**今夜21時のリール**：0_まとめ
+  - 動画：https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_0_%E3%81%BE%E3%81%A8%E3%82%81.mp4
+  - リールの表紙（必ずこれにする）：https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E5%B1%8A%E3%81%8F%E5%AD%90%E8%82%B2%E3%81%A6_0_%E3%81%BE%E3%81%A8%E3%82%81_reelcover.jpg
+
+投稿したら、MUSE_NOTES.md に「○日 ○○ 投稿済み」と書いてください。
+
+---
+
+
 # Muse へ：Wolly街ナビの説明動画（2026-12-19・6本）
 
 さいたま市・富士見エリアの子育てママ向け。縦 9:16・15〜20秒。動画ごとにインスタ用の静止画（1080×1350）もあります。投稿はしていません（投稿は Muse の SNS チームでお願いします）。
