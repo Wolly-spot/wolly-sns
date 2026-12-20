@@ -1,8 +1,135 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-19T21:30:00",
+ "updated": "2026-12-20T09:31:46",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "fujimi-e-lalaport-saison-1226",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-20 09:31",
+   "title": "セゾン会員に買物券が当たるかも（12/26〜30）",
+   "caption": "セゾン会員に買物券が当たるかも（12/26〜30）\n\n期間中のレシートで応募できるよ。セゾンカード会員限定だよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：ららぽーと富士見）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261220_fujimi_e-lalaport-saison-1226.jpg"
+   ],
+   "file": "media/posts/20261220_fujimi_e-lalaport-saison-1226.jpg",
+   "source": {
+    "name": "ららぽーと富士見",
+    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3719444.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-e-aeon-waon10-0101",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-20 09:31",
+   "title": "専門店でWAON POINT10倍（1/1〜3）",
+   "caption": "専門店でWAON POINT10倍（1/1〜3）\n\nお正月の3日間、イオンタウンの専門店でポイントが10倍だよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：イオンタウンふじみ野）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261220_fujimi_e-aeon-waon10-0101.jpg"
+   ],
+   "file": "media/posts/20261220_fujimi_e-aeon-waon10-0101.jpg",
+   "source": {
+    "name": "イオンタウンふじみ野",
+    "url": "https://www.aeontown.co.jp/fujimino/event/detail/261218_1.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-e-aeon-bingo-0101",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-20 09:31",
+   "title": "お正月のおたのしみビンゴ大会（1/1）",
+   "caption": "お正月のおたのしみビンゴ大会（1/1）\n\n元日にイオンタウンでビンゴ大会があるよ。くわしくはページを見てね。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：イオンタウンふじみ野）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261220_fujimi_e-aeon-bingo-0101.jpg"
+   ],
+   "file": "media/posts/20261220_fujimi_e-aeon-bingo-0101.jpg",
+   "source": {
+    "name": "イオンタウンふじみ野",
+    "url": "https://www.aeontown.co.jp/fujimino/event/detail/261217_1.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-cocoon-winter-bargain-2027",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-20 09:31",
+   "title": "コクーンの冬のバーゲン（12/26〜1/11）",
+   "caption": "コクーンの冬のバーゲン（12/26〜1/11）\n\n約100店が参加。1/3はポムポムプリンのステージもあるよ\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：コクーンシティ）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261220_saitama_e-cocoon-winter-bargain-2027.jpg"
+   ],
+   "file": "media/posts/20261220_saitama_e-cocoon-winter-bargain-2027.jpg",
+   "source": {
+    "name": "コクーンシティ",
+    "url": "https://www.cocooncity.jp/winter-bargain_2027/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "fujimi-e-binuma-music-hanabi-1226",
    "type": "post",
