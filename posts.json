@@ -1,8 +1,39 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-21T21:30:00",
+ "updated": "2026-12-22T09:30:03",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "saitama-e-railway-toretanzu-2026",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-22 09:30",
+   "title": "鉄道博物館でとれたんず10周年フェス（〜1/11）",
+   "caption": "鉄道博物館でとれたんず10周年フェス（〜1/11）\n\nヘッドマークの車両やキーワードラリーでステッカーがもらえるよ。参加無料（入館料は別）\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：鉄道博物館）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261222_saitama_e-railway-toretanzu-2026.jpg"
+   ],
+   "file": "media/posts/20261222_saitama_e-railway-toretanzu-2026.jpg",
+   "source": {
+    "name": "鉄道博物館",
+    "url": "https://www.railway-museum.jp/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "fujimi-n-miyoshi-cfci-2026",
    "type": "post",
