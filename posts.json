@@ -1,6 +1,6 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-23T09:31:13",
+ "updated": "2026-12-23T10:42:01",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
   {
@@ -63,6 +63,278 @@
     "Facebook",
     "Threads",
     "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "video-0176a526",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-23",
+   "title": "2026-12-23 レジャー 6周目",
+   "caption": "富士見エリアのママへ\n冬休み、近くのモールでなにかやってるかな？って、出かける前に知りたいよね。\nWolly街ナビの「モール全特集」なら、埼玉県の35か所のモールのお知らせを毎日まとめていて、イベントは319件。\n65か所のモールが家から近い順に出て、たとえばイオンタウンふじみ野の「お子さま餅つき大会（1/1）」も見つかるよ。\n冬休みのおでかけ前に見返せるよう、保存しておくと便利かも。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-23_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_6%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/富士見エリア_街ナビ説明_2026-12-23_レジャー_6周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-23_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_6%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-23_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_6%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：問いかけは生活の場面から（冬休みのおでかけ） / 動画相談：町の具体を早めに（イオンタウンふじみ野・13分） / チラシ：数字は大きく（35か所・319件・65か所）"
+  },
+  {
+   "id": "video-1b7e625d",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-23",
+   "title": "2026-12-23 住まい 6周目",
+   "caption": "富士見エリアのママへ\n大そうじでゴミがたくさん。あしたは何のゴミの日だったかな？って、カレンダーを見に行くことあるよね。\nWolly街ナビの「カテゴリーから探す」→「ゴミの日」なら、住所から地区を見つけて、これから1週間のゴミの日を出してくれるよ（12/24は不燃・有害・ペットボトルなど、12/25は可燃ごみ・資源プラスチック）。\n祝日も収集すること、年末年始は市のお知らせでたしかめてね、という案内もあるよ。\n大そうじの前に見返せるよう、保存しておくと便利かも。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-23_%E4%BD%8F%E3%81%BE%E3%81%84_6%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/富士見エリア_街ナビ説明_2026-12-23_住まい_6周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-23_%E4%BD%8F%E3%81%BE%E3%81%84_6%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-23_%E4%BD%8F%E3%81%BE%E3%81%84_6%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：問いかけは生活の場面から（大そうじ） / 動画相談：町の具体を早めに（富士見市・鶴瀬東の地区） / チラシ：日にちはカレンダーのように並べて見せる（12/24・12/25）"
+  },
+  {
+   "id": "video-06042bab",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-23",
+   "title": "2026-12-23 買い物 6周目",
+   "caption": "富士見エリアのママへ\n子どもとランチ。ベビーカーのまま入れるかな…って、お店の前で考えちゃうよね。\nWolly街ナビの「ベビーカーで入れるお店」なら、富士見市・ふじみ野市・三芳町のお店が65件。お昼向き（9件）・夜向き（2件）でもしぼれるよ。\nベビーカーOK・ソファー席・キッズメニューも、お店ごとにひと目でわかるのがうれしいポイント。\nランチの前に見返せるよう、保存しておくと便利かも。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-23_%E8%B2%B7%E3%81%84%E7%89%A9_6%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/富士見エリア_街ナビ説明_2026-12-23_買い物_6周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-23_%E8%B2%B7%E3%81%84%E7%89%A9_6%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-23_%E8%B2%B7%E3%81%84%E7%89%A9_6%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：問いかけはママの本音から（お店の前で考える） / 動画相談：町の具体を早めに（3市町・65件・ふじみ野のお店） / チラシ：数字は大きく、単位は小さく（65件・9・2）"
+  },
+  {
+   "id": "video-d8340044",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-23",
+   "title": "2026-12-23 レジャー 7周目",
+   "caption": "さいたま市のママへ\n冬休み、子どもとモールに行くなら、なにかイベントがある日がいいよね。\nWolly街ナビの「モール全特集」なら、埼玉県の36か所のモールのお知らせを毎日まとめていて、イベントは333件。\n66か所のモールが家から近い順に出て、「子どもイベントあり」でもしぼれるのがうれしいポイント。もうすぐ終わるお知らせも見られるよ。\n冬休みのおでかけ前に見返せるよう、保存しておくと便利かも。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-23_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_7%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/さいたま市_街ナビ説明_2026-12-23_レジャー_7周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-23_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_7%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-23_%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC_7%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：問いかけは生活の場面から（冬休みのおでかけ） / 動画相談：発見は1つにしぼる（モールのイベントがまとまっている） / チラシ：数字は大きく（36か所・333件・66か所）"
+  },
+  {
+   "id": "video-ed3ecdd7",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-23",
+   "title": "2026-12-23 住まい 7周目",
+   "caption": "さいたま市のママへ\n年末の大そうじ、出したいゴミがいっぱい。でもゴミの日、何曜日だっけ？ってなるよね。\nWolly街ナビの「カテゴリーから探す」→「ゴミの日」なら、住んでいる町から地区をえらぶだけ。もえるごみ（週2回）や資源物1類（週1回）の曜日を調べて、保存しておけるよ。\nもえるごみの早朝地区（朝5:30まで）にもチェックできるのがうれしいポイント。\n大そうじの前に見返せるよう、保存しておくと便利かも。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-23_%E4%BD%8F%E3%81%BE%E3%81%84_7%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/さいたま市_街ナビ説明_2026-12-23_住まい_7周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-23_%E4%BD%8F%E3%81%BE%E3%81%84_7%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-23_%E4%BD%8F%E3%81%BE%E3%81%84_7%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：問いかけは生活の場面から（年末の大そうじ） / 動画相談：町の具体を早めに（浦和区高砂の地区） / チラシ：数字は大きく（週2回・週1回・朝5:30）"
+  },
+  {
+   "id": "video-9e2464a3",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-23",
+   "title": "2026-12-23 買い物 7周目",
+   "caption": "さいたま市のママへ\nベビーカーで出かけた日のごはん、入れるお店かな…って入口で迷っちゃうよね。\nWolly街ナビの「ベビーカーで入れるお店」なら、さいたま市のお店が431件。お昼向き（44件）・夜向き（25件）でもしぼれるよ。\nベビーカーOK・キッズメニュー・おむつ替えも、お店ごとにひと目でわかるのがうれしいポイント。\nおでかけの前に見返せるよう、保存しておくと便利かも。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-23_%E8%B2%B7%E3%81%84%E7%89%A9_7%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/さいたま市_街ナビ説明_2026-12-23_買い物_7周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-23_%E8%B2%B7%E3%81%84%E7%89%A9_7%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-23_%E8%B2%B7%E3%81%84%E7%89%A9_7%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：問いかけはママの本音から（入口で迷う） / 動画相談：町の具体を早めに（431件・コクーンシティのお店） / チラシ：数字は大きく、単位は小さく（431件・44・25）"
+  },
+  {
+   "id": "monchan-2026-12-23-1",
+   "type": "monchan",
+   "area": "富士見エリア",
+   "category": "Monちゃん",
+   "date": "2026-12-23",
+   "title": "年末年始にあいている病院・薬局がわかるよ",
+   "caption": "富士見エリアのママへ\n病院がお休みの年末年始に、子どもが熱を出したら…って思うと、ちょっと心配になるよね。Wolly街ナビのホームに、期間限定（1/3まで）で「年末年始にあいている病院・薬局」がのっているよ🐾\n\n✓ 12/29〜1/3の急患・当番の病院や薬局\n✓ 電話相談ものってるよ\n✓ 富士見エリアで10か所\n\nお休みに入る前に見返せるよう、保存しておくと安心かも。\n\nWolly街ナビのホームで「年末年始にあいている病院・薬局」をタップしてね。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Monちゃん"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/monchan/2026-12-23_1.jpg"
+   ],
+   "use": [
+    "Instagram（フィード）",
+    "Facebook",
+    "Threads",
+    "公式LINE のメッセージ（画像）"
+   ]
+  },
+  {
+   "id": "monchan-2026-12-23-2",
+   "type": "monchan",
+   "area": "さいたま市",
+   "category": "Monちゃん",
+   "date": "2026-12-23",
+   "title": "住んでいる町からゴミの日がわかるよ",
+   "caption": "さいたま市のママへ\n年末の大そうじ、出したいものがたくさん。でもゴミの日、何曜日だっけ？ってなるよね。Wolly街ナビの「ゴミの日」なら、住んでいる町から曜日を調べて保存できるよ🐾\n\n✓ 地区が分かれている町も、えらぶだけ\n✓ もえるごみは週2回・資源物1類は週1回\n✓ もえるごみの早朝地区（朝5:30まで）もチェックできる\n\n大そうじの前に見返せるよう、保存しておくと便利かも。\n\nWolly街ナビの「カテゴリーから探す」→「ゴミの日」をタップしてね。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Monちゃん"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/monchan/2026-12-23_2.jpg"
+   ],
+   "use": [
+    "Instagram（フィード）",
+    "Facebook",
+    "Threads",
+    "公式LINE のメッセージ（画像）"
+   ]
+  },
+  {
+   "id": "monchan-2026-12-23-3",
+   "type": "monchan",
+   "area": "富士見エリア",
+   "category": "Monちゃん",
+   "date": "2026-12-23",
+   "title": "ベビーカーで入れるお店が65件",
+   "caption": "富士見エリアのママへ\nベビーカーでおでかけした日のごはん、入れるかな…ってお店の前で考えちゃうよね。Wolly街ナビの「ベビーカーで入れるお店」に、富士見市・ふじみ野市・三芳町のお店が65件のっているよ🐾\n\n✓ お昼向き9件・夜向き2件でしぼれる\n✓ ベビーカーOK・ソファー席・座敷・キッズメニューがひと目でわかる\n✓ 地図やお店のページにもすぐ行けるよ\n\nおでかけの前に見返せるよう、保存しておくと便利かも。\n\nWolly街ナビのホームで「ベビーカーで入れるお店」をタップしてね。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Monちゃん"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/monchan/2026-12-23_3.jpg"
+   ],
+   "use": [
+    "Instagram（フィード）",
+    "Facebook",
+    "Threads",
+    "公式LINE のメッセージ（画像）"
    ]
   },
   {
