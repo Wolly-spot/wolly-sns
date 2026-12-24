@@ -1,8 +1,71 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-24T10:31:49",
+ "updated": "2026-12-24T21:33:35",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "fujimi-s-lalaport-shochinosuke-close",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "お店情報",
+   "date": "2026-12-24 21:33",
+   "title": "ららぽーと富士見の「承知の助」1/11閉店",
+   "caption": "ららぽーと富士見の「承知の助」1/11閉店\n\nららぽーと富士見のお店が1/11で閉店するよ。行くなら早めにね。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：号外NET 富士見市・ふじみ野市）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261224_fujimi_s-lalaport-shochinosuke-close.jpg"
+   ],
+   "file": "media/posts/20261224_fujimi_s-lalaport-shochinosuke-close.jpg",
+   "source": {
+    "name": "号外NET 富士見市・ふじみ野市",
+    "url": "https://fujimi-fujimino.goguynet.jp/2026/12/24/syouchinosuke/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-s-mybasket-omiya-kitabukuro",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "お店情報",
+   "date": "2026-12-24 21:33",
+   "title": "まいばすけっと大宮北袋町2丁目店（1/15予定）",
+   "caption": "まいばすけっと大宮北袋町2丁目店（1/15予定）\n\n小さなスーパーが大宮区北袋町にできるよ。ちょっとした買い物に便利そう\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：宮原大宮ドットコム）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261224_saitama_s-mybasket-omiya-kitabukuro.jpg"
+   ],
+   "file": "media/posts/20261224_saitama_s-mybasket-omiya-kitabukuro.jpg",
+   "source": {
+    "name": "宮原大宮ドットコム",
+    "url": "https://miyahara-kitaku.com/mybasket-omiya-kitafukuro2/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "fujimi-n-fujimi-gomi-nenmatsu",
    "type": "post",
