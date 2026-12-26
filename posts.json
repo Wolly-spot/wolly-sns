@@ -1,8 +1,166 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-25T22:12:36",
+ "updated": "2026-12-26T09:30:00",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "fujimi-e-miyoshi-ochibahaki-0116",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-26 09:30",
+   "title": "三芳で落ち葉掃き体験（1/16）〆1/12",
+   "caption": "三芳で落ち葉掃き体験（1/16）〆1/12\n\n伝統の農法を体験できるよ。無料・焼き芋もあるよ（数量限定）。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：三芳町）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261226_fujimi_e-miyoshi-ochibahaki-0116.jpg"
+   ],
+   "file": "media/posts/20261226_fujimi_e-miyoshi-ochibahaki-0116.jpg",
+   "source": {
+    "name": "三芳町",
+    "url": "https://www.town.saitama-miyoshi.lg.jp/work/nougyou/ochibahaki-270116.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-e-fujimi-lib-kodomoeiga-0109",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-26 09:30",
+   "title": "中央図書館のこども映画会（1/9）",
+   "caption": "中央図書館のこども映画会（1/9）\n\n「銭天堂」を上映するよ。申込みなしで直接行ってね。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：富士見市立図書館）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261226_fujimi_e-fujimi-lib-kodomoeiga-0109.jpg"
+   ],
+   "file": "media/posts/20261226_fujimi_e-fujimi-lib-kodomoeiga-0109.jpg",
+   "source": {
+    "name": "富士見市立図書館",
+    "url": "https://www.lib.fujimi.saitama.jp/movie/?id=1650"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-e-fujimi-lib-ohanashi-0106",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-26 09:30",
+   "title": "中央図書館の赤ちゃんおはなし会（1/6）",
+   "caption": "中央図書館の赤ちゃんおはなし会（1/6）\n\n乳幼児向けの絵本や手遊びだよ。申込みなしで行けるよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：富士見市立図書館）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261226_fujimi_e-fujimi-lib-ohanashi-0106.jpg"
+   ],
+   "file": "media/posts/20261226_fujimi_e-fujimi-lib-ohanashi-0106.jpg",
+   "source": {
+    "name": "富士見市立図書館",
+    "url": "https://www.lib.fujimi.saitama.jp/ohanashi/?id=1656"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-shiyakusho-yasai-1228",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-26 09:30",
+   "title": "市役所で新鮮野菜の即売会（12/28）",
+   "caption": "市役所で新鮮野菜の即売会（12/28）\n\n若手農家さんの野菜や花を直接買えるよ。お正月の準備に。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：さいたま市）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261226_saitama_e-shiyakusho-yasai-1228.jpg"
+   ],
+   "file": "media/posts/20261226_saitama_e-shiyakusho-yasai-1228.jpg",
+   "source": {
+    "name": "さいたま市",
+    "url": "https://www.city.saitama.lg.jp/006/014/008/003/015/009/p135612.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-kagakukan-taiyo-1227",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-26 09:30",
+   "title": "宇宙科学館 太陽観察会（12/27）無料",
+   "caption": "宇宙科学館 太陽観察会（12/27）無料\n\n屋上で望遠鏡をつかって太陽を見よう。雨の日はお休みだよ。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：さいたま市青少年宇宙科学館）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261226_saitama_e-kagakukan-taiyo-1227.jpg"
+   ],
+   "file": "media/posts/20261226_saitama_e-kagakukan-taiyo-1227.jpg",
+   "source": {
+    "name": "さいたま市青少年宇宙科学館",
+    "url": "https://www.city.saitama.lg.jp/kagakukan/event/p089213.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "fujimi-s-lalaport-tenpyo-kimchi",
    "type": "post",
