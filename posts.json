@@ -1,8 +1,103 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-26T21:30:00",
+ "updated": "2026-12-27T09:40:53",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "fujimi-n-nenmatsu-koukyoushisetsu-2026",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "ニュース",
+   "date": "2026-12-27 09:40",
+   "title": "富士見・ふじみ野の公共施設 年末年始のお休み",
+   "caption": "富士見・ふじみ野の公共施設 年末年始のお休み\n\n市役所は12/29〜1/3お休み。図書館は1/4まで休むよ。出かける前に見てね。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：号外NET 富士見市・ふじみ野市）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261227_fujimi_n-nenmatsu-koukyoushisetsu-2026.jpg"
+   ],
+   "file": "media/posts/20261227_fujimi_n-nenmatsu-koukyoushisetsu-2026.jpg",
+   "source": {
+    "name": "号外NET 富士見市・ふじみ野市",
+    "url": "https://fujimi-fujimino.goguynet.jp/2026/12/26/koukyoushisetsu/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-s-nenmatsu-eigyou-2026",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "お店情報",
+   "date": "2026-12-27 09:40",
+   "title": "ららぽーと・イオンタウンなど年末年始の営業時間",
+   "caption": "ららぽーと・イオンタウンなど年末年始の営業時間\n\n大みそかは早じまいのお店が多いよ。トナリエは元日お休み。買い物前にチェックしてね。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：号外NET 富士見市・ふじみ野市）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261227_fujimi_s-nenmatsu-eigyou-2026.jpg"
+   ],
+   "file": "media/posts/20261227_fujimi_s-nenmatsu-eigyou-2026.jpg",
+   "source": {
+    "name": "号外NET 富士見市・ふじみ野市",
+    "url": "https://fujimi-fujimino.goguynet.jp/2026/12/27/shopping/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-kagakukan-doboku-nu-0106",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-27 09:40",
+   "title": "宇宙科学館にヌゥが来る（1/6）入館無料",
+   "caption": "宇宙科学館にヌゥが来る（1/6）入館無料\n\n土木の科学展にヌゥが登場。重機のラジコン体験も。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：さいたま市青少年宇宙科学館）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261227_saitama_e-kagakukan-doboku-nu-0106.jpg"
+   ],
+   "file": "media/posts/20261227_saitama_e-kagakukan-doboku-nu-0106.jpg",
+   "source": {
+    "name": "さいたま市青少年宇宙科学館",
+    "url": "https://www.city.saitama.lg.jp/kagakukan/category/001/p125635.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "fujimi-s-lalaport-orihica-sale-0106",
    "type": "post",
