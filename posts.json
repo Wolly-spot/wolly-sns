@@ -1,8 +1,104 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-27T21:30:01",
+ "updated": "2026-12-28T09:48:09",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "fujimi-e-nanbatajo-oshogatsu-2027",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-28 09:48",
+   "title": "難波田城公園のお正月（1/4〜）",
+   "caption": "難波田城公園のお正月（1/4〜）\n\n昔のおもちゃやお正月飾りを楽しめるよ。1/9はミニたこ作り（原則無料）。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：富士見市）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261228_fujimi_e-nanbatajo-oshogatsu-2027.jpg"
+   ],
+   "file": "media/posts/20261228_fujimi_e-nanbatajo-oshogatsu-2027.jpg",
+   "source": {
+    "name": "富士見市",
+    "url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/shiryoukan/nanbatajo/exhibitions/syougatu.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-e-lalaport-seki-yuzuru-0101",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-28 09:48",
+   "title": "フードコートの席をゆずると500円券（1/1〜3）",
+   "caption": "フードコートの席をゆずると500円券（1/1〜3）\n\n食べたら40分以内に席をゆずってね。1,200円以上のレシートで各日先着250名だよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：ららぽーと富士見）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261228_fujimi_e-lalaport-seki-yuzuru-0101.jpg"
+   ],
+   "file": "media/posts/20261228_fujimi_e-lalaport-seki-yuzuru-0101.jpg",
+   "source": {
+    "name": "ららぽーと富士見",
+    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3729570.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-e-jizouin-omisoka-kane-1231",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "今週のイベント",
+   "date": "2026-12-28 09:48",
+   "title": "地蔵院で昼間の「大晦日の鐘」（12/31）",
+   "caption": "地蔵院で昼間の「大晦日の鐘」（12/31）\n\n13時半〜14時半に鐘をつけるよ。昼間だから小さい子とも行きやすそう。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：号外NET 富士見市・ふじみ野市）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261228_fujimi_e-jizouin-omisoka-kane-1231.jpg"
+   ],
+   "file": "media/posts/20261228_fujimi_e-jizouin-omisoka-kane-1231.jpg",
+   "source": {
+    "name": "号外NET 富士見市・ふじみ野市",
+    "url": "https://fujimi-fujimino.goguynet.jp/2026/12/28/jizouin/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "fujimi-e-fujimi-hoiku-2gatsu-0105",
    "type": "post",
