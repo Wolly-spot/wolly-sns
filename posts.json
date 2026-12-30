@@ -1,8 +1,103 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-30T10:24:58",
+ "updated": "2026-12-30T21:30:02",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "fujimi-s-lalaport-liege-sucre-0115",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "お店情報",
+   "date": "2026-12-30 21:30",
+   "title": "ワッフルとカヌレのお店が期間限定出店（1/15〜24）",
+   "caption": "ワッフルとカヌレのお店が期間限定出店（1/15〜24）\n\nベルギーワッフルやカヌレがならぶよ。おやつや手みやげにどうぞ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：ららぽーと富士見）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261230_fujimi_s-lalaport-liege-sucre-0115.jpg"
+   ],
+   "file": "media/posts/20261230_fujimi_s-lalaport-liege-sucre-0115.jpg",
+   "source": {
+    "name": "ららぽーと富士見",
+    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3733869.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "fujimi-s-lalaport-hasamiyaki-0109",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "お店情報",
+   "date": "2026-12-30 21:30",
+   "title": "ららぽーと富士見に波佐見焼が大集合（1/9〜21）",
+   "caption": "ららぽーと富士見に波佐見焼が大集合（1/9〜21）\n\nふだん使いの器やおしゃれな食器がそろうよ。1F 3COINS+plus前だよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：ららぽーと富士見）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261230_fujimi_s-lalaport-hasamiyaki-0109.jpg"
+   ],
+   "file": "media/posts/20261230_fujimi_s-lalaport-hasamiyaki-0109.jpg",
+   "source": {
+    "name": "ららぽーと富士見",
+    "url": "https://mitsui-shopping-park.com/lalaport/fujimi/event/3733854.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-n-haihai-race-urawa-0116",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "ニュース",
+   "date": "2026-12-30 21:30",
+   "title": "浦和でハイハイレース（1/16）無料",
+   "caption": "浦和でハイハイレース（1/16）無料\n\n1歳2か月ごろまでの赤ちゃん向け。予約が必要で〆1/15だよ。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：いこーよ）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261230_saitama_n-haihai-race-urawa-0116.jpg"
+   ],
+   "file": "media/posts/20261230_saitama_n-haihai-race-urawa-0116.jpg",
+   "source": {
+    "name": "いこーよ",
+    "url": "https://iko-yo.net/events/613123"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "fujimi-s-lalaport-bargain-0101",
    "type": "post",
