@@ -1,8 +1,71 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-29T21:30:01",
+ "updated": "2026-12-30T09:30:02",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "fujimi-s-lalaport-bargain-0101",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "お店情報",
+   "date": "2026-12-30 09:30",
+   "title": "ららぽーとバーゲン（1/1〜11）",
+   "caption": "ららぽーとバーゲン（1/1〜11）\n\n約128店が最大70%OFFだよ。1/2・3は新春の抽選会もあるよ。\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：号外NET 富士見市・ふじみ野市）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261230_fujimi_s-lalaport-bargain-0101.jpg"
+   ],
+   "file": "media/posts/20261230_fujimi_s-lalaport-bargain-0101.jpg",
+   "source": {
+    "name": "号外NET 富士見市・ふじみ野市",
+    "url": "https://fujimi-fujimino.goguynet.jp/2026/12/30/lalaportfujimibargain/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-musashinomura-pony-yabusame",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-30 09:30",
+   "title": "むさしの村でポニーの流鏑馬体験（1/2〜4）",
+   "caption": "むさしの村でポニーの流鏑馬体験（1/2〜4）\n\n3歳〜小学生がポニーに乗って流鏑馬に挑戦。1回1,000円（入園料は別）。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：PR TIMES（むさしの村））",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261230_saitama_e-musashinomura-pony-yabusame.jpg"
+   ],
+   "file": "media/posts/20261230_saitama_e-musashinomura-pony-yabusame.jpg",
+   "source": {
+    "name": "PR TIMES（むさしの村）",
+    "url": "https://prtimes.jp/main/html/rd/p/000000061.000158792.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "saitama-e-minnanohiroba-niji-moushikomi",
    "type": "post",
