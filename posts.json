@@ -1,6 +1,6 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-31T09:30:01",
+ "updated": "2026-12-31T10:30:38",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
   {
@@ -63,6 +63,278 @@
     "Facebook",
     "Threads",
     "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "video-e2a58bae",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-31",
+   "title": "2026-12-31 保育園幼稚園 9周目",
+   "caption": "富士見エリアのママへ\n2月から保育園に入れたいとき、申込みの締め切りが気になるよね。\nWolly街ナビのホームの「締め切り間近！！」に、富士見市の保育施設 2月入所の申込み（1/5まで・あと5日）がのっているよ。\nもうすぐ終わる申しこみやイベントが毎日自動でならぶから、うっかり忘れの前に見返せるよう、保存しておくと便利かも。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-31_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_9%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/富士見エリア_街ナビ説明_2026-12-31_保育園幼稚園_9周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-31_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_9%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-31_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_9%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
+   "size": "1080x1920",
+   "seconds": 16.5,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：発見は1つだけ（2月入所の申込みの締め切り） / 動画相談：ママの本音・生活の場面から入る（2月から保育園） / チラシ：静止画は文字だけの切りぬきの左に少しよゆうを入れる"
+  },
+  {
+   "id": "video-b81f1a8d",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-31",
+   "title": "2026-12-31 公園 9周目",
+   "caption": "富士見エリアのママへ\nお正月、おばあちゃんちへ行ったとき、近くで子どもとあそべる公園があるとうれしいよね。\nWolly街ナビの「カテゴリーから探す」→「駐車場のある公園マップ」なら、富士見市・ふじみ野市・三芳町の229公園を、公園の名前や町名でさがせるよ。トイレがあるのは54か所。\n富士見市だけでも、広い公園（1ha〜）が10か所、水遊びできる所が2か所あるよ。\nおでかけの前に見返せるよう、保存しておくと便利かも。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-31_%E5%85%AC%E5%9C%92_9%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/富士見エリア_街ナビ説明_2026-12-31_公園_9周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-31_%E5%85%AC%E5%9C%92_9%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-31_%E5%85%AC%E5%9C%92_9%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：人の気配を出す（お正月のおばあちゃんちの場面） / チラシ：数字は大きく（229公園・トイレあり54か所） / 動画相談：静止画の切りぬきは横:たて＝4〜4.5くらい"
+  },
+  {
+   "id": "video-c1cc808f",
+   "type": "video",
+   "area": "富士見エリア",
+   "category": "動画",
+   "date": "2026-12-31",
+   "title": "2026-12-31 支援 9周目",
+   "caption": "富士見エリアのママへ\n児童手当、うちはいくらになるのか気になるよね。\nWolly街ナビの「カテゴリーから探す」→「児童手当」には、子どもの年齢・人数で月1〜3万円、0歳〜高校生年代（18歳の年度末まで）の子を育てている人が対象…と、やさしくまとめてあるよ。\n所得制限はなし、第3子からは月3万円。市町ごとの窓口の電話もあるよ。\n申請を忘れないよう、保存して見返すと便利かも。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-31_%E6%94%AF%E6%8F%B4_9%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/富士見エリア_街ナビ説明_2026-12-31_支援_9周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-31_%E6%94%AF%E6%8F%B4_9%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E5%AF%8C%E5%A3%AB%E8%A6%8B%E3%82%A8%E3%83%AA%E3%82%A2_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-31_%E6%94%AF%E6%8F%B4_9%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "チラシ：数字は大きく、単位は小さく（月1〜3万円） / 動画相談：発見は1つだけ（児童手当の金額） / 動画相談：キャラの絵が出る画面は _2 をスマホに、数字は _1orig から切りぬく"
+  },
+  {
+   "id": "video-362995f1",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-31",
+   "title": "2026-12-31 保育園幼稚園 10周目",
+   "caption": "さいたま市のママへ\n来年の幼稚園、入園料のことも気になるころかも。\nWolly街ナビの「カテゴリーから探す」→「幼稚園の入園料」には、幼稚園・認定こども園（幼稚園機能）に入園した子の入園料を、1人につき最大2万円まで補助するしくみがのっているよ。\n6月下旬ごろに通っている園から案内があるみたい。市外の園も対象だよ。\n入園の準備をはじめる前に見返せるよう、保存しておくと便利かも。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-31_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_10%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/さいたま市_街ナビ説明_2026-12-31_保育園幼稚園_10周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-31_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_10%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-31_%E4%BF%9D%E8%82%B2%E5%9C%92%E5%B9%BC%E7%A8%9A%E5%9C%92_10%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "チラシ：数字は大きく、単位は小さく（最大2万円） / 動画相談：発見は1つだけ（入園料の補助） / 動画相談：キャラの絵が出る画面は _2 をスマホに、数字は _1orig から切りぬく"
+  },
+  {
+   "id": "video-f0b599d7",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-31",
+   "title": "2026-12-31 公園 10周目",
+   "caption": "さいたま市のママへ\nお正月の週末、子どもとゆっくりお散歩できたらいいよね。\nWolly街ナビの「週末どこ行く」で「公園」をえらぶと、16か所の公園が新しくのせた順にならぶよ。さいたま市南区の別所沼公園ものっているよ。\n今週末（1/2・1/3）のおでかけ先に迷ったら、保存して見返すと便利かも。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-31_%E5%85%AC%E5%9C%92_10%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/さいたま市_街ナビ説明_2026-12-31_公園_10周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-31_%E5%85%AC%E5%9C%92_10%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-31_%E5%85%AC%E5%9C%92_10%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：生活の場面から入る（お正月の週末のお散歩） / 動画相談：町の具体を早めに（別所沼公園・南区） / 動画相談：ほかのサイトの写真はかくして、文字だけ見せる"
+  },
+  {
+   "id": "video-622ef03b",
+   "type": "video",
+   "area": "さいたま市",
+   "category": "動画",
+   "date": "2026-12-31",
+   "title": "2026-12-31 支援 10周目",
+   "caption": "さいたま市のママへ\n赤ちゃんが来たばかりのころ、家事までは手がまわらない日もあるよね。\nWolly街ナビの「カテゴリーから探す」→「子育てヘルパー」には、ヘルパーさんが家事・育児をお手伝いしてくれる「子育てヘルパー派遣」がのっているよ。1時間500円だよ。\n妊娠中・1歳未満の子がいて、日中に手伝える人がいないおうちが対象。1か月前に申し込んでおくと安心みたい。\n出産の前に見返せるよう、保存しておくと便利かも。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Wolly"
+   ],
+   "video": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-31_%E6%94%AF%E6%8F%B4_10%E5%91%A8%E7%9B%AE.mp4",
+   "file": "media/videos/さいたま市_街ナビ説明_2026-12-31_支援_10周目.mp4",
+   "cover": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-31_%E6%94%AF%E6%8F%B4_10%E5%91%A8%E7%9B%AE.jpg",
+   "still": "https://wolly-spot.github.io/wolly-sns/media/videos/%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82_%E8%A1%97%E3%83%8A%E3%83%93%E8%AA%AC%E6%98%8E_2026-12-31_%E6%94%AF%E6%8F%B4_10%E5%91%A8%E7%9B%AE_still.jpg",
+   "reel_cover": null,
+   "priority": false,
+   "size": "1080x1920",
+   "seconds": 19.2,
+   "use": [
+    "Instagram リール",
+    "TikTok",
+    "YouTube ショート",
+    "LINE VOOM",
+    "公式LINE のメッセージ（動画）"
+   ],
+   "memo": "動画相談：ママの本音から入る（産後すぐ家事を手伝ってほしい） / チラシ：数字は大きく（1時間500円） / 動画相談：キャラの絵が出る画面は _2 をスマホに、数字は _1orig から切りぬく"
+  },
+  {
+   "id": "monchan-2026-12-31-1",
+   "type": "monchan",
+   "area": "富士見エリア",
+   "category": "Monちゃん",
+   "date": "2026-12-31",
+   "title": "子どもの年齢・人数で月1〜3万円だよ",
+   "caption": "富士見エリアのママへ\n児童手当って、うちはいくらになるのか気になるよね。Wolly街ナビの「児童手当」なら、やさしくまとめてあるよ🐾\n\n✓ 子どもの年齢・人数で月1〜3万円\n✓ 0歳〜高校生年代（18歳の年度末まで）の子を育てている人が対象\n✓ 所得制限なし、第3子からは月3万円\n\n市町ごとの窓口の電話ものっているから、保存しておくと便利かも。\n\nWolly街ナビの「カテゴリーから探す」→「児童手当」をタップしてね。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Monちゃん"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/monchan/2026-12-31_1.jpg"
+   ],
+   "use": [
+    "Instagram（フィード）",
+    "Facebook",
+    "Threads",
+    "公式LINE のメッセージ（画像）"
+   ]
+  },
+  {
+   "id": "monchan-2026-12-31-2",
+   "type": "monchan",
+   "area": "さいたま市",
+   "category": "Monちゃん",
+   "date": "2026-12-31",
+   "title": "子育てヘルパーが1時間500円だよ",
+   "caption": "さいたま市のママへ\n赤ちゃんが来たばかりのころは、家事まで手がまわらない日もあるよね。Wolly街ナビの「子育てヘルパー」に、ヘルパーさんに来てもらえるしくみがのっているよ🐾\n\n✓ 家事・育児のお手伝いが1時間500円\n✓ 妊娠中・1歳未満の子がいて、日中に手伝える人がいないおうちが対象\n✓ 使えるのは産後20日まで（双子などは30日）、1か月前の申込みが安心\n\n出産の前に見返せるよう、保存しておくと便利かも。\n\nWolly街ナビの「カテゴリーから探す」→「子育てヘルパー」をタップしてね。\nくわしくはプロフィールの公式LINEから👉 @908wrcaq",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Monちゃん"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/monchan/2026-12-31_2.jpg"
+   ],
+   "use": [
+    "Instagram（フィード）",
+    "Facebook",
+    "Threads",
+    "公式LINE のメッセージ（画像）"
+   ]
+  },
+  {
+   "id": "monchan-2026-12-31-3",
+   "type": "monchan",
+   "area": "富士見エリア",
+   "category": "Monちゃん",
+   "date": "2026-12-31",
+   "title": "新生児聴覚検査は3,000円まで助成",
+   "caption": "富士見エリアのママへ\n生まれてすぐの耳の検査、お金のことが気になるよね。Wolly街ナビの「新生児聴覚検査の助成」にまとまっているよ🐾\n\n✓ はじめての1回は3,000円まで助成（富士見市・ふじみ野市）\n✓ 生まれたばかりの赤ちゃんが対象\n✓ 上限より高い分は自己負担\n\n出産の前に見返せるよう、保存しておくと便利かも。\n\nWolly街ナビの「カテゴリーから探す」→「新生児聴覚検査の助成」をタップしてね。\nくわしくはプロフィールの公式LINEから👉 @592xjtes",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ",
+    "#Monちゃん"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/monchan/2026-12-31_3.jpg"
+   ],
+   "use": [
+    "Instagram（フィード）",
+    "Facebook",
+    "Threads",
+    "公式LINE のメッセージ（画像）"
    ]
   },
   {
