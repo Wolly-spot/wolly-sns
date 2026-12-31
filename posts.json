@@ -1,8 +1,70 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-30T21:30:02",
+ "updated": "2026-12-31T09:30:01",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "saitama-e-kawaguchi-kagakukan-nou-fushigi",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-31 09:30",
+   "title": "川口市立科学館「脳のフシギ」科学展（1/5〜）",
+   "caption": "川口市立科学館「脳のフシギ」科学展（1/5〜）\n\n錯覚や思いこみを体験して遊べる特別展。〜2/7まで。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：ウォーカープラス）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261231_saitama_e-kawaguchi-kagakukan-nou-fushigi.jpg"
+   ],
+   "file": "media/posts/20261231_saitama_e-kawaguchi-kagakukan-nou-fushigi.jpg",
+   "source": {
+    "name": "ウォーカープラス",
+    "url": "https://www.walkerplus.com/event/ar0311e625600/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-craftcafe-urawa-taiyaki",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2026-12-31 09:30",
+   "title": "浦和でたい焼き作り体験（1/1〜3）",
+   "caption": "浦和でたい焼き作り体験（1/1〜3）\n\n家族で交代しながら12匹焼いて持ち帰れるよ。予約制。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：ウォーカープラス）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20261231_saitama_e-craftcafe-urawa-taiyaki.jpg"
+   ],
+   "file": "media/posts/20261231_saitama_e-craftcafe-urawa-taiyaki.jpg",
+   "source": {
+    "name": "ウォーカープラス",
+    "url": "https://www.walkerplus.com/event/ar0311e628134/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "fujimi-s-lalaport-liege-sucre-0115",
    "type": "post",
