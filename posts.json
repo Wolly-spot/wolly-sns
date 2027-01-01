@@ -1,8 +1,102 @@
 {
  "about": "Wolly（さいたま市・富士見エリアの子育て情報とスキマバイト）のSNS投稿用の素材。Claude が毎日自動で作る。type: post=毎日の街ナビの記事 / video=動画（still＝同じ内容のインスタ用の静止画 1080×1350）/ flyer=チラシ / monchan=Monちゃんの投稿画像（毎日3枚）。caption と hashtags はそのまま使える。images・video は直接ダウンロードできるURL。使い方は MUSE.md。",
- "updated": "2026-12-31T21:30:00",
+ "updated": "2027-01-01T09:30:01",
  "site": "https://wolly-spot.github.io/wolly-sns/",
  "posts": [
+  {
+   "id": "fujimi-s-2027-newopen-matome",
+   "type": "post",
+   "area": "富士見エリア",
+   "category": "お店情報",
+   "date": "2027-01-01 09:30",
+   "title": "2027年にオープン予定のお店・施設まとめ",
+   "caption": "2027年にオープン予定のお店・施設まとめ\n\n1/15トナリエにロレインブロウ、夏はニトリふじみ野店だよ\n\n富士見エリアの子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @592xjtes\n\n（出典：号外NET 富士見市・ふじみ野市）",
+   "hashtags": [
+    "#富士見市",
+    "#ふじみ野市",
+    "#三芳町",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20270101_fujimi_s-2027-newopen-matome.jpg"
+   ],
+   "file": "media/posts/20270101_fujimi_s-2027-newopen-matome.jpg",
+   "source": {
+    "name": "号外NET 富士見市・ふじみ野市",
+    "url": "https://fujimi-fujimino.goguynet.jp/2027/01/01/2027newopen/"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi-fujimi/",
+   "line": "@592xjtes",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-minkaen-mayudama-0109",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2027-01-01 09:30",
+   "title": "民家園で小正月の繭玉飾り（1/9〜17）無料",
+   "caption": "民家園で小正月の繭玉飾り（1/9〜17）無料\n\n古い民家に小正月の繭玉飾りを展示するよ。入館は無料だよ。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：市報さいたま 1月号）",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20270101_saitama_e-minkaen-mayudama-0109.jpg"
+   ],
+   "file": "media/posts/20270101_saitama_e-minkaen-mayudama-0109.jpg",
+   "source": {
+    "name": "市報さいたま 1月号",
+    "url": "https://www.city.saitama.lg.jp/006/014/010/001/012/024/p135601.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
+  {
+   "id": "saitama-e-chikozan-zoo-shinnen-0102",
+   "type": "post",
+   "area": "さいたま市",
+   "category": "今週のイベント",
+   "date": "2027-01-01 09:30",
+   "title": "智光山こども動物園のお正月（1/2・3）",
+   "caption": "智光山こども動物園のお正月（1/2・3）\n\n子どもに先着で干支の缶バッジ！ポニーやヤギのお出迎えもあるよ。中学生以下は入園無料。\n\nさいたま市の子育て家庭向けに、Wolly街ナビで毎日あつめているよ。\nくわしくはプロフィールのLINEから👉 @908wrcaq\n\n（出典：智光山公園（埼玉県公園緑地協会））",
+   "hashtags": [
+    "#さいたま市",
+    "#さいたま子育て",
+    "#子育てママ",
+    "#Wolly街ナビ"
+   ],
+   "images": [
+    "https://wolly-spot.github.io/wolly-sns/media/posts/20270101_saitama_e-chikozan-zoo-shinnen-0102.jpg"
+   ],
+   "file": "media/posts/20270101_saitama_e-chikozan-zoo-shinnen-0102.jpg",
+   "source": {
+    "name": "智光山公園（埼玉県公園緑地協会）",
+    "url": "https://www.parks.or.jp/chikozan/event/007/007019.html"
+   },
+   "navi": "https://wolly-spot.github.io/wolly-machi-navi/",
+   "line": "@908wrcaq",
+   "use": [
+    "Instagram フィード（4:5）",
+    "Facebook",
+    "Threads",
+    "公式LINE のタイムライン（LINE VOOM）"
+   ]
+  },
   {
    "id": "fujimi-e-kitain-daruma-0103",
    "type": "post",
